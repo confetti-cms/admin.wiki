@@ -64,7 +64,7 @@ $feature->select('shape')->options(['cycle','square'])
 ]
 ```
 
-## Example raw options
+## Example define key and label
 ```php
 $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 ```
@@ -76,12 +76,39 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
         "options": [
           {
             "key": "shape1",
-            "value": "Cycle"
+            "label": "Cycle"
           },
           {
             "key": "shape2",
-            "value": "Square"
+            "label": "Square"
           }
         ]
       }
 ```
+
+## Example by file names
+```php
+$feature->select('logo')->fromDirectory('logos')
+```
+
+## Confetti Schema
+```json
+      {
+        "type": "options",
+        "options": [
+          {
+            "key": "logo-potlodenfabriek.png",
+            "label": "Logo potlodenfabriek",
+            "file": "https://potlodenfabriek.nl/assets/logos/logo-potlodenfabriek.png",
+            "content_hash": "ph938t3w4ghp943g89pr0u2r4ghloifhg3g"
+          },
+          {
+            "key": "logo-pennenfabriek.png",
+            "label": "Logo pennenfabriek",
+            "file": "https://pennenfabriek.nl/assets/logos/logo-pennenfabriek.png",
+            "content_hash": "h9f43l83t0u954bdfb98hg4bgsfuhug3ghj"
+          }
+        ]
+      }
+```
+You can get the file by `url` or get more information about the file with the content_hash
