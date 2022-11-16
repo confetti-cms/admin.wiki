@@ -7,9 +7,9 @@ All admin pages will consist of 1 section. You will receive an array with compon
 [
   {
     "parent_key": "",
-    "key": "views/home.blade.php",
-    "type": "local_file",
-    "object_name": "f777f91d36f7b62f651595990d61c2fa598fbd0a",
+    "key": "pages",
+    "label": "Pages",
+    "type": "section",
     "source": {
       "directory": "views",
       "file": "home.blade.php",
@@ -19,8 +19,8 @@ All admin pages will consist of 1 section. You will receive an array with compon
     }
   },
   {
-    "parent_key": "views/home.blade.php",
-    "key": "into",
+    "parent_key": "pages",
+    "key": "pages.intro",
     "type": "group",
     "label": "Intro",
     "source": {
@@ -32,7 +32,7 @@ All admin pages will consist of 1 section. You will receive an array with compon
     }
   },
   {
-    "parent_key": "intro",
+    "parent_key": "pages.intro.intro",
     "key": "intro.shape",
     "type": "select",
     "decorations": [
@@ -83,5 +83,6 @@ All admin pages will consist of 1 section. You will receive an array with compon
     }
   }
 ]
+
 
 ```
