@@ -100,18 +100,18 @@ $feature->select('logo')->fromDirectory('logos')
             "key": "logo-potlodenfabriek.png",
             "label": "Logo potlodenfabriek",
             "file": "https://potlodenfabriek.nl/assets/logos/logo-potlodenfabriek.png",
-            "content_hash": "ph938t3w4ghp943g89pr0u2r4ghloifhg3g"
+            "object_name": "ph938t3w4ghp943g89pr0u2r4ghloifhg3g"
           },
           {
             "key": "logo-pennenfabriek.png",
             "label": "Logo pennenfabriek",
             "file": "https://pennenfabriek.nl/assets/logos/logo-pennenfabriek.png",
-            "content_hash": "h9f43l83t0u954bdfb98hg4bgsfuhug3ghj"
+            "object_name": "h9f43l83t0u954bdfb98hg4bgsfuhug3ghj"
           }
         ]
       }
 ```
-You can get the file by `url` or get more information about the file with the content_hash
+You can get the file by `url` or get more information about the file with the object_name
 
 ## Example by data
 
