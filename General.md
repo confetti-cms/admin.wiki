@@ -1,7 +1,4 @@
-All admin pages will consist of 1 section. You will receive an array with components per section. The first component will consist of type local_file. This array is completed by groups that then contain other components.
-
-
-
+All admin pages will consist of 1 section. You will receive an array with components per section. The first component will consist of type section. This array is completed by other components.
 
 ```json
 [
