@@ -118,27 +118,14 @@ You can get the file by `url` or get more information about the file with the co
 ![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
 
 ```php
-$employer->select('movie')->fromSection('movies')
+$employer->select('favorite_movie')->fromSection('movies')
 ```
 
 ## Confetti Schema
 ```json
       {
         "type": "data",
-        "options": [
-          {
-            "key": "logo-potlodenfabriek.png",
-            "label": "Logo potlodenfabriek",
-            "file": "https://potlodenfabriek.nl/assets/logos/logo-potlodenfabriek.png",
-            "content_hash": "ph938t3w4ghp943g89pr0u2r4ghloifhg3g"
-          },
-          {
-            "key": "logo-pennenfabriek.png",
-            "label": "Logo pennenfabriek",
-            "file": "https://pennenfabriek.nl/assets/logos/logo-pennenfabriek.png",
-            "content_hash": "h9f43l83t0u954bdfb98hg4bgsfuhug3ghj"
-          }
-        ]
+        "key": "movies"
       }
 ```
 You can get the file by `url` or get more information about the file with the content_hash
