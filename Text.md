@@ -10,6 +10,8 @@ $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
 ## Confetti Schema
 ```json
 [
+  ...
+
   {
     "parent_key": "intro",
     "key": "intro.title",
