@@ -123,6 +123,8 @@ You can get the file by `url` or get more information about the file with the ob
 
 ![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
 
+Here we assume that there is another section where movies have been added with a number of stars. We only want to be able to select films with more than 2 stars here.
+
 ```php
 $employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 2)
 ```
@@ -133,7 +135,14 @@ $employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 
 
       {
         "type": "rest_v1",
-        "endpoint": "https://api.movie-lovers.com/sections/movies?where=stars>2"
+        "endpoint": "https://api.movie-lovers.com/sections/movies?where=stars>2",
+        "queries": [
+          {
+            "type":  "where",
+            "condition": ">",
+            "value": 2
+          }
+        ]
       }
 
       ...
