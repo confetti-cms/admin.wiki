@@ -120,7 +120,7 @@ $employer->select('favorite_movie')->fromSection('movies')
 ## Confetti Schema
 ```json
       {
-        "type": "data",
+        "type": "section",
         "key": "movies"
       }
 ```
