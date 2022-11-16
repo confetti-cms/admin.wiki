@@ -20,10 +20,6 @@ $feature->select('shape')->options(['cycle','square'])
         "value": "Shape"
       },
       {
-        "type": "placeholder",
-        "value": "Shape"
-      },
-      {
         "type": "default",
         "value": "cycle"
       },
