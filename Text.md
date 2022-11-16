@@ -2,12 +2,12 @@
 ![image](https://user-images.githubusercontent.com/16726304/202292003-c6079e90-4078-4aef-b358-db415c9d0303.png)
 https://formkit.com/inputs/text
 
-## Short example
+## Example
 ```php
 $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
 ```
 
-## Components
+## Confetti Schema
 ```json
 [
   {
