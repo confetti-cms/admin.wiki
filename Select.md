@@ -128,7 +128,7 @@ $employer->select('favorite_movie')->fromSection('movies')
         "key": "movies"
       }
 ```
-You can get the file by `url` or get more information about the file with the content_hash
+You can get all movies from an endpoint. In that endpoint it will also become clear which data you should show.
 
 
 
