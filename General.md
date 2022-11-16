@@ -38,26 +38,6 @@ All admin pages will consist of 1 section. You will receive an array with compon
         "value": "Shape"
       },
       {
-        "type": "placeholder",
-        "value": "Shape"
-      },
-      {
-        "type": "default",
-        "value": "cycle"
-      },
-      {
-        "type": "help",
-        "value": "Type here the title intro title"
-      },
-      {
-        "type": "prefix",
-        "image_url": "https://confetti-cms.com/assets/icon_shape.png"
-      },
-      {
-        "type": "suffix",
-        "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
-      },
-      {
         "type": "options",
         "options": [
           {
