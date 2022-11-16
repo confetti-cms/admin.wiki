@@ -124,7 +124,7 @@ You can get the file by `url` or get more information about the file with the ob
 ![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
 
 ```php
-$employer->select('favorite_movie')->fromSection('movies')
+$employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 2)
 ```
 
 ## Confetti Schema
@@ -132,8 +132,8 @@ $employer->select('favorite_movie')->fromSection('movies')
       ...
 
       {
-        "type": "section",
-        "key": "movies"
+        "type": "rest_v1",
+        "endpoint": "https://api.movie-lovers.com/sections/movies?where=stars>2"
       }
 
       ...
