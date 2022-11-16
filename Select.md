@@ -10,6 +10,8 @@ $feature->select('shape')->options(['cycle','square'])
 ## Confetti Schema
 ```json
 [
+  ...
+
   {
     "parent_key": "intro",
     "key": "intro.shape",
@@ -67,6 +69,8 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
 ## Confetti Schema
 ```json
+      ...
+
       {
         "type": "options",
         "options": [
@@ -80,6 +84,8 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
           }
         ]
       }
+
+      ...
 ```
 
 ## Example by file names
@@ -89,6 +95,8 @@ $feature->select('logo')->fromDirectory('logos')
 
 ## Confetti Schema
 ```json
+      ...
+
       {
         "type": "files",
         "options": [
@@ -106,6 +114,8 @@ $feature->select('logo')->fromDirectory('logos')
           }
         ]
       }
+
+      ...
 ```
 You can get the file by `url` or get more information about the file with the object_name
 
@@ -119,10 +129,14 @@ $employer->select('favorite_movie')->fromSection('movies')
 
 ## Confetti Schema
 ```json
+      ...
+
       {
         "type": "section",
         "key": "movies"
       }
+
+      ...
 ```
 You can get all movies from an endpoint. In that endpoint it will also become clear which data you should show.
 
