@@ -1,14 +1,20 @@
 All admin pages will consist of 1 section. You will receive an array with components per section. The first component will consist of type `section`. This array is completed by other components.
 
-All possible keys (for a type) in an object will always be present. In an array, you do not get back the objects that are not defined. For example, the object with type `help` will not be present if it is not defined.
+All possible keys in an object will always be present. In an array, you do not get back the objects that are not defined. For example, the object with type `help` will not be present if it is not defined.
 
 ```json
 [
   {
     "parent_key": "",
     "key": "pages",
-    "label": "Pages",
     "type": "section",
+    "decorations": [
+      {
+        "type": "label",
+        "value": "Pages"
+      },
+    ],
+    "decorations": [],
     "source": {
       "directory": "views",
       "file": "home.blade.php",
@@ -21,7 +27,12 @@ All possible keys (for a type) in an object will always be present. In an array,
     "parent_key": "pages",
     "key": "pages.intro",
     "type": "group",
-    "label": "Intro",
+    "decorations": [
+      {
+        "type": "label",
+        "value": "Intro"
+      },
+    ],
     "source": {
       "directory": "views",
       "file": "home.blade.php",
