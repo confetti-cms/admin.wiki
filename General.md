@@ -14,7 +14,6 @@ All possible keys in an object will always be present. In an array, you do not g
         "value": "Pages"
       },
     ],
-    "decorations": [],
     "source": {
       "directory": "views",
       "file": "home.blade.php",
