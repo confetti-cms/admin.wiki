@@ -77,5 +77,5 @@ All possible keys in an object will always be present. In an array, you do not g
 ```
 
 ## JSON:API
-We cannot use json api by default because we want to save a file with supplied components in 1 request. This is possible in a fairly new version, but is not possible at all in libraries.
+We cannot use the JSON:API standard because we want to save a file with supplied components in 1 request. This is possible in a fairly new version, but is not possible at all in libraries.
 > See https://jsonapi.org/ext/atomic/
