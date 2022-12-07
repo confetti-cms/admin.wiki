@@ -41,8 +41,8 @@ All possible keys in an object will always be present. In an array, you do not g
     }
   },
   {
-    "parent_key": "pages.intro.intro",
-    "key": "intro.shape",
+    "parent_key": "pages.intro",
+    "key": "pages.intro.shape",
     "type": "select",
     "decorations": [
       {
