@@ -69,7 +69,7 @@
         "type": "section",
         "decorations": [
             {
-                "type": "menu",
+                "type": "menu_left",
                 "method": "direct",
                 "label": "Pages",
                 "url": "https://admin.confetti-cms.com/page"
@@ -135,7 +135,7 @@
         "type": "section",
         "decorations": [
             {
-                "type": "menu",
+                "type": "menu_left",
                 "method": "direct",
                 "label": "Menu",
                 "url": "https://admin.confetti-cms.com/menu",
@@ -156,7 +156,7 @@
         "type": "section",
         "decorations": [
             {
-                "type": "menu",
+                "type": "menu_left",
                 "method": "direct",
                 "label": "Footer",
                 "url": "https://admin.confetti-cms.com/footer",
