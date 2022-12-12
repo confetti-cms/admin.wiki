@@ -40,6 +40,7 @@
     $page = section('page')
         // Generate a list with 3 columns for the pages overview
         ->list('active', 'title', 'slug')
+        // Get current page
         ->where('slug' , request()->slug())
         ->first();
 
