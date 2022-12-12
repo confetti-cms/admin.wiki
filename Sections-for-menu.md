@@ -75,14 +75,20 @@
                 "url": "https://admin.confetti-cms.com/page"
             },
             {
-                "type": "label_plural",
+                "type": "label",
                 "value": "Pages"
             },
             {
-                "type": "bulk_action",
+                "type": "primary_action",
                 "method": "redirect",
                 "label": "Add page",
                 "url": "https://admin.confetti-cms.com/page/{self_generated_uuid}"
+            },
+            {
+                "type": "bulk_action",
+                "method": "delete",
+                "label": "Delete selected pages",
+                "url": "https://api.confetti-cms.com/page/[uuid]"
             },
             {
                 "type": "list",
@@ -135,6 +141,10 @@
         "type": "section",
         "decorations": [
             {
+                "type": "label",
+                "value": "Menu"
+            },
+            {
                 "type": "menu_left",
                 "method": "direct",
                 "label": "Menu",
@@ -155,6 +165,10 @@
         "key": "footer",
         "type": "section",
         "decorations": [
+            {
+                "type": "label",
+                "value": "Footer"
+            },
             {
                 "type": "menu_left",
                 "method": "direct",
