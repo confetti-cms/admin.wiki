@@ -69,12 +69,20 @@
         "type": "section",
         "decorations": [
             {
-                "type": "label",
-                "value": "Page"
+                "type": "menu",
+                "method": "direct",
+                "label": "Pages",
+                "url": "https://admin.confetti-cms.com/page"
             },
             {
                 "type": "label_plural",
                 "value": "Pages"
+            },
+            {
+                "type": "bulk_action",
+                "method": "redirect",
+                "label": "Add page",
+                "url": "https://admin.confetti-cms.com/page/{self_generated_uuid}"
             },
             {
                 "type": "list",
@@ -90,6 +98,25 @@
                     {
                         "key": "page.slug",
                         "label": "Slug"
+                    }
+                ]
+            },
+            {
+                "type": "row_actions",
+                "actions": [
+                    {
+                        "type": "remove",
+                        "method": "delete",
+                        "url": "https://api.confetti-cms.com/page/{page.uuid}",
+                        "label": "Remove page",
+                        "icon": "https://assets.confetti-cms.com/icons/remove.svg"
+                    },
+                    {
+                        "type": "edit",
+                        "method": "direct",
+                        "url": "https://admin.confetti-cms.com/page/{page.uuid}",
+                        "label": "Edit page",
+                        "icon": "https://assets.confetti-cms.com/icons/edit.svg"
                     }
                 ]
             }
@@ -108,8 +135,11 @@
         "type": "section",
         "decorations": [
             {
-                "type": "label",
-                "value": "Menu"
+                "type": "menu",
+                "method": "direct",
+                "label": "Menu",
+                "url": "https://admin.confetti-cms.com/menu",
+                "icon": "https://assets.confetti-cms.com/icons/hamburger.svg"
             }
         ],
         "source": {
@@ -126,8 +156,11 @@
         "type": "section",
         "decorations": [
             {
-                "type": "label",
-                "value": "Footer"
+                "type": "menu",
+                "method": "direct",
+                "label": "Footer",
+                "url": "https://admin.confetti-cms.com/footer",
+                "icon": "https://assets.confetti-cms.com/icons/horizontal_lines.svg"
             }
         ],
         "source": {
