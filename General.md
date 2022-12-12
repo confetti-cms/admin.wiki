@@ -12,7 +12,7 @@ All possible keys in an object will always be present. In an array, you do not g
       {
         "type": "label",
         "value": "Pages"
-      },
+      }
     ],
     "source": {
       "directory": "views",
@@ -30,7 +30,7 @@ All possible keys in an object will always be present. In an array, you do not g
       {
         "type": "label",
         "value": "Intro"
-      },
+      }
     ],
     "source": {
       "directory": "views",
