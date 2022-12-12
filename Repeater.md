@@ -1,0 +1,127 @@
+![image](https://user-images.githubusercontent.com/16726304/207101861-4519b673-c756-4ea1-8723-1287c8b9c6a9.png)
+
+## FormKit
+https://formkit.com/inputs/repeater
+
+## Example
+
+```blade
+@section('footer')
+    @php($footer = section('footer')->label('Footer'))
+    <footer>
+        <div class="container">
+            <h3>{{ $column->text('title') }}</h3>
+            @foreach($footer->multiple('socials')->min(2)->max(7) as $button)
+                <a href="{{ $button->url('url') }}">
+                    <img src="{{ $button->image('image') }}">
+                </a>
+            @endforeach
+        </div>
+    </footer>
+@endsection
+
+```
+
+## Confetti Schema
+```json
+[
+    {
+        "parent_key": "",
+        "key": "footer",
+        "type": "section",
+        "decorations": [
+            {
+                "type": "label",
+                "value": "Footer"
+            }
+        ],
+        "source": {
+            "directory": "views",
+            "file": "home.blade.php",
+            "line": 0,
+            "from": 0,
+            "to": 0
+        }
+    },
+    {
+        "parent_key": "footer",
+        "key": "footer.title",
+        "type": "text",
+        "decorations": [
+            {
+                "type": "label",
+                "value": "Title"
+            }
+        ],
+        "source": {
+            "directory": "views",
+            "file": "home.blade.php",
+            "line": 5,
+            "from": 9,
+            "to": 34
+        }
+    },
+    {
+        "parent_key": "footer",
+        "key": "footer.socials",
+        "type": "repeater",
+        "decorations": [
+            {
+                "type": "label",
+                "value": "Socials"
+            },
+            {
+                "type": "min",
+                "value": "2"
+            },
+            {
+                "type": "max",
+                "value": "7"
+            }
+        ],
+        "source": {
+            "directory": "views",
+            "file": "home.blade.php",
+            "line": 6,
+            "from": 11,
+            "to": 70
+        }
+    },
+    {
+        "parent_key": "footer.socials",
+        "key": "footer.socials.url",
+        "type": "url",
+        "decorations": [
+            {
+                "type": "label",
+                "value": "Url"
+            }
+        ],
+        "source": {
+            "directory": "views",
+            "file": "home.blade.php",
+            "line": 7,
+            "from": 15,
+            "to": 55
+        }
+    },
+    {
+        "parent_key": "footer.socials",
+        "key": "footer.socials.icon",
+        "type": "image",
+        "decorations": [
+            {
+                "type": "label",
+                "value": "Icon"
+            }
+        ],
+        "source": {
+            "directory": "views",
+            "file": "home.blade.php",
+            "line": 8,
+            "from": 19,
+            "to": 65
+        }
+    }
+]
+```
