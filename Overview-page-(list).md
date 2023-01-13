@@ -7,11 +7,11 @@
 
     $pages->button()->new();
     // Generate a list with 3 columns for the pages overview
-    $pages->list('active', 'title', 'slug')->delete()->edit();
+    $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit();
     $pages->pagination();
 
     // Get current page
-    $page = $pages->one('page')->where('slug' , request()->slug())->first();
+    $page = $pages->toOne('page')->where('slug' , request()->slug())->first();
 
     // Define de fields for every page
     $title = $page->text('title')->min(2)->max(300)->required();
