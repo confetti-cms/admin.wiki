@@ -43,7 +43,7 @@
         "data": {
           "method": "direct",
           "label": "Pages",
-          "url": "https://admin.confetti-cms.com/page"
+          "url": "https://admin.confetti-cms.com/pages"
         }
       },
       {
@@ -82,7 +82,7 @@
         "type": "url",
         "data": {
           "target": "self",
-          "value": "https://admin.confetti-cms.com/page/{self_generated_uuid}"
+          "value": "https://admin.confetti-cms.com/pages/page/123e4567-e89b-12d3-a456-426614174000"
         }
       }
     ],
@@ -119,11 +119,13 @@
           "actions": [
             {
               "type": "delete",
-              "url": "todo"
+              "target": "remove",
+              "url": "https://admin.confetti-cms.com/pages/page/123e4567-e89b-12d3-a456-426614174000"
             },
             {
               "type": "edit",
-              "url": "todo"
+              "target": "self",
+              "url": "https://admin.confetti-cms.com/pages/page/123e4567-e89b-12d3-a456-426614174000"
             }
           ]
         }
@@ -143,8 +145,19 @@
     "type": "pagination",
     "decorations": [
       {
-        "type": "??",
-        "data": {}
+        "type": "page",
+        "data": [
+          {
+            "index": 1,
+            "label": "1",
+            "url": "https://admin.confetti-cms.com/pages?page=1"
+          },
+          {
+            "index": 2,
+            "label": "2",
+            "url":  "https://admin.confetti-cms.com/pages?page=2"
+          }
+        ]
       }
     ],
     "source": {
