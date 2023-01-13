@@ -59,7 +59,6 @@
 ```json
 [
   {
-    "id": 100,
     "type": "menu_left",
     "data": {
       "target": "self",
@@ -68,7 +67,6 @@
     }
   },
   {
-    "id": 200,
     "type": "menu_left",
     "data": {
       "target": "self",
@@ -77,7 +75,6 @@
     }
   },
   {
-    "id": 300,
     "type": "menu_left",
     "data": {
       "target": "self",
