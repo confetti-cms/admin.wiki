@@ -11,7 +11,7 @@
     $pages->pagination();
 
     // Get current page
-    $page = $pages->where('slug' , request()->slug())->first();
+    $page = $pages->one('page')->where('slug' , request()->slug())->first();
 
     // Define de fields for every page
     $title = $page->text('title')->min(2)->max(300)->required();
