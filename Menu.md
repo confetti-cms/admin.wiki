@@ -30,8 +30,10 @@
 @php
     $pages = section('pages');
 
+    $pages->buttonNew();
     // Generate a list with 3 columns for the pages overview
-    $pages->list('active', 'title', 'slug');
+    $pages->list('active', 'title', 'slug')->delete()->edit();
+    $pages->pagination();
 
     // Get current page
     $page = $pages->where('slug' , request()->slug())->first();
@@ -48,7 +50,6 @@
 @else
     @include('errors.404')
 @endif
-
 ```
 
 ## Confetti Schema
