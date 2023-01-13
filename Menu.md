@@ -61,7 +61,6 @@
   {
     "id": 100,
     "type": "menu_left",
-    "component_id": 10,
     "data": {
       "target": "self",
       "label": "Pages",
@@ -71,7 +70,6 @@
   {
     "id": 200,
     "type": "menu_left",
-    "component_id": 20,
     "data": {
       "target": "self",
       "label": "Banner",
@@ -81,7 +79,6 @@
   {
     "id": 300,
     "type": "menu_left",
-    "component_id": 30,
     "data": {
       "target": "self",
       "label": "Footer",
