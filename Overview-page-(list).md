@@ -5,7 +5,7 @@
 @php
     $pages = section('pages');
 
-    $pages->buttonNew();
+    $pages->button()->new();
     // Generate a list with 3 columns for the pages overview
     $pages->list('active', 'title', 'slug')->delete()->edit();
     $pages->pagination();
