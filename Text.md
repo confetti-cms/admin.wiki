@@ -19,39 +19,57 @@ $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
     "decorations": [
       {
         "type": "label",
-        "value": "Title of the intro"
+        "data": {
+          "value": "Title of the intro"
+        }
       },
       {
         "type": "placeholder",
-        "value": "Design your website"
+        "data": {
+          "value": "Design your website"
+        }
       },
       {
         "type": "default",
-        "value": "Home"
+        "data": {
+          "value": "Home"
+        }
       },
       {
         "type": "help",
-        "value": "Type here the title intro title"
+        "data": {
+          "value": "Type here the title intro title"
+        }
       },
       {
         "type": "required",
-        "value": true
+        "data": {
+          "value": true
+        }
       },
       {
         "type": "minlength",
-        "value": 10
+        "data": {
+          "value": 10
+        }
       },
       {
         "type": "minlength_apply",
-        "value": true
+        "data": {
+          "value": true
+        }
       },
       {
         "type": "maxlength",
-        "value": 100
+        "data": {
+          "value": 100
+        }
       },
       {
         "type": "maxlength_apply",
-        "value": true
+        "data": {
+          "value": true
+        }
       },
       {
         "type": "prefix",
