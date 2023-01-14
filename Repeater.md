@@ -32,7 +32,7 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "data:": {
+                "data":": {
                     "value": "Footer"
                 }
             }
@@ -52,7 +52,7 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "data: {
+                "data": {
                    "value": "Title"
                 }
             }
@@ -72,19 +72,19 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "data: {
+                "data": {
                    "value": "Socials"
                 }
             },
             {
                 "type": "min",
-                "data: {
+                "data": {
                    "value": "2"
                 }
             },
             {
                 "type": "max",
-                "data: {
+                "data": {
                    "value": "7"
                 }
             }
@@ -104,7 +104,7 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "data: {
+                "data": {
                    "value": "Url"
                 }
             }
@@ -124,7 +124,7 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "data: {
+                "data": {
                    "value": "Icon"
                 }
             }
