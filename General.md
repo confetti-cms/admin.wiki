@@ -11,7 +11,9 @@ All possible keys in an object will always be present. In an array, you do not g
     "decorations": [
       {
         "type": "label",
-        "value": "Pages"
+        "data: {
+          "value": "Pages"
+        }
       }
     ],
     "source": {
@@ -29,7 +31,9 @@ All possible keys in an object will always be present. In an array, you do not g
     "decorations": [
       {
         "type": "label",
-        "value": "Intro"
+        "data: {
+          "value": "Intro"
+        }
       }
     ],
     "source": {
@@ -51,14 +55,16 @@ All possible keys in an object will always be present. In an array, you do not g
       },
       {
         "type": "options",
-        "options": [
-          {
-            "key": "shape1",
-            "value": "Cycle"
-          },
-          {
-            "key": "shape2",
-            "value": "Square"
+        "data: {
+          "options": [
+            {
+              "key": "shape1",
+              "value": "Cycle"
+            },
+            {
+              "key": "shape2",
+              "value": "Square"
+            }
           }
         ]
       }
