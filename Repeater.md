@@ -32,7 +32,9 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "value": "Footer"
+                "data:": {
+                    "value": "Footer"
+                }
             }
         ],
         "source": {
@@ -50,7 +52,9 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "value": "Title"
+                "data: {
+                   "value": "Title"
+                }
             }
         ],
         "source": {
@@ -68,15 +72,21 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "value": "Socials"
+                "data: {
+                   "value": "Socials"
+                }
             },
             {
                 "type": "min",
-                "value": "2"
+                "data: {
+                   "value": "2"
+                }
             },
             {
                 "type": "max",
-                "value": "7"
+                "data: {
+                   "value": "7"
+                }
             }
         ],
         "source": {
@@ -94,7 +104,9 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "value": "Url"
+                "data: {
+                   "value": "Url"
+                }
             }
         ],
         "source": {
@@ -112,7 +124,9 @@ https://formkit.com/inputs/repeater
         "decorations": [
             {
                 "type": "label",
-                "value": "Icon"
+                "data: {
+                   "value": "Icon"
+                }
             }
         ],
         "source": {
