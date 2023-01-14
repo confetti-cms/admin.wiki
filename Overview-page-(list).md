@@ -32,6 +32,8 @@
 > GET /components?key_prefix=pages
 
 Door type menu_left kan je weten welke menu item je hebt geselecteerd. Verder heb je die hier niet nodig.
+`self` is een normal link
+`delete` is een API endpoint met HTTP method DELETE
 
 ```json
 [
