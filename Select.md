@@ -19,37 +19,37 @@ $feature->select('shape')->options(['cycle','square'])
     "decorations": [
       {
         "type": "label",
-        "data: {
+        "data": {
           "value": "Shape"
         }
       },
       {
         "type": "default",
-        "data: {
+        "data": {
           "value": "cycle"
         }
       },
       {
         "type": "help",
-        "data: {
+        "data": {
           "value": "Type here the title intro title"
         }
       },
       {
         "type": "prefix",
-        "data: {
+        "data": {
           "image_url": "https://confetti-cms.com/assets/icon_shape.png"
         }
       },
       {
         "type": "suffix",
-        "data: {
+        "data": {
           "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
         }
       },
       {
         "type": "options",
-        "data: {
+        "data": {
           "options": [
             {
               "key": "cycle",
@@ -85,7 +85,7 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
       {
         "type": "options",
-        "data: {
+        "data": {
           "options": [
             {
               "key": "shape1",
@@ -113,7 +113,7 @@ $feature->select('logo')->fromDirectory('logos')
 
       {
         "type": "files",
-        "data: {
+        "data": {
           "options": [
             {
               "key": "logo-potlodenfabriek.png",
@@ -151,7 +151,7 @@ $employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 
 
       {
         "type": "rest_v1",
-        "data: {
+        "data": {
           "endpoint": "https://api.movie-lovers.com/sections/movies?where=stars>2",
           "queries": [
             {
