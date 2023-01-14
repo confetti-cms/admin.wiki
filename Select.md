@@ -19,36 +19,48 @@ $feature->select('shape')->options(['cycle','square'])
     "decorations": [
       {
         "type": "label",
-        "value": "Shape"
+        "data: {
+          "value": "Shape"
+        }
       },
       {
         "type": "default",
-        "value": "cycle"
+        "data: {
+          "value": "cycle"
+        }
       },
       {
         "type": "help",
-        "value": "Type here the title intro title"
+        "data: {
+          "value": "Type here the title intro title"
+        }
       },
       {
         "type": "prefix",
-        "image_url": "https://confetti-cms.com/assets/icon_shape.png"
+        "data: {
+          "image_url": "https://confetti-cms.com/assets/icon_shape.png"
+        }
       },
       {
         "type": "suffix",
-        "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
+        "data: {
+          "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
+        }
       },
       {
         "type": "options",
-        "options": [
-          {
-            "key": "cycle",
-            "label": "Cycle"
-          },
-          {
-            "key": "square",
-            "label": "Square"
-          }
-        ]
+        "data: {
+          "options": [
+            {
+              "key": "cycle",
+              "label": "Cycle"
+            },
+            {
+              "key": "square",
+              "label": "Square"
+            }
+          ]
+        }
       }
     ],
     "source": {
@@ -73,14 +85,16 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
       {
         "type": "options",
-        "options": [
-          {
-            "key": "shape1",
-            "label": "Cycle"
-          },
-          {
-            "key": "shape2",
-            "label": "Square"
+        "data: {
+          "options": [
+            {
+              "key": "shape1",
+              "label": "Cycle"
+            },
+            {
+              "key": "shape2",
+              "label": "Square"
+            }
           }
         ]
       }
@@ -99,18 +113,20 @@ $feature->select('logo')->fromDirectory('logos')
 
       {
         "type": "files",
-        "options": [
-          {
-            "key": "logo-potlodenfabriek.png",
-            "label": "Logo potlodenfabriek",
-            "file": "https://potlodenfabriek.nl/assets/logos/logo-potlodenfabriek.png",
-            "object_name": "ph938t3w4ghp943g89pr0u2r4ghloifhg3g"
-          },
-          {
-            "key": "logo-pennenfabriek.png",
-            "label": "Logo pennenfabriek",
-            "file": "https://pennenfabriek.nl/assets/logos/logo-pennenfabriek.png",
-            "object_name": "h9f43l83t0u954bdfb98hg4bgsfuhug3ghj"
+        "data: {
+          "options": [
+            {
+              "key": "logo-potlodenfabriek.png",
+              "label": "Logo potlodenfabriek",
+              "file": "https://potlodenfabriek.nl/assets/logos/logo-potlodenfabriek.png",
+              "object_name": "ph938t3w4ghp943g89pr0u2r4ghloifhg3g"
+            },
+            {
+              "key": "logo-pennenfabriek.png",
+              "label": "Logo pennenfabriek",
+              "file": "https://pennenfabriek.nl/assets/logos/logo-pennenfabriek.png",
+              "object_name": "h9f43l83t0u954bdfb98hg4bgsfuhug3ghj"
+            }
           }
         ]
       }
@@ -135,12 +151,14 @@ $employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 
 
       {
         "type": "rest_v1",
-        "endpoint": "https://api.movie-lovers.com/sections/movies?where=stars>2",
-        "queries": [
-          {
-            "type":  "where",
-            "condition": ">",
-            "value": 2
+        "data: {
+          "endpoint": "https://api.movie-lovers.com/sections/movies?where=stars>2",
+          "queries": [
+            {
+              "type":  "where",
+              "condition": ">",
+              "value": 2
+            }
           }
         ]
       }
