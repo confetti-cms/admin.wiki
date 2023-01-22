@@ -34,16 +34,18 @@ curl --location --request GET 'localhost:3010/api/callback?code=example_code321'
 **Response:**
 ```json
 {
-    "profile": {
+    "auth": {
         "aud": "ToFvV9xEki1amSf9iw8Amq5dBm0X7A3A",
-        "exp": 1674358208,
-        "iat": 1674322208,
+        "exp": 1674459823,
+        "iat": 1674423823,
         "iss": "https://dev-esz6mwtnerekkyi5.eu.auth0.com/",
+        "sid": "kn_a2j3mgI3mEebeP5Qe2fimrMGRBJIQ",
+        "sub": "github|16726304"
+    },
+    "profile": {
         "name": "Reindert",
         "nickname": "reindert-vetter",
         "picture": "https://avatars.githubusercontent.com/u/16726304?v=4",
-        "sid": "kn_a2j3mgI3mEebeP5Qe2fimrMGRBJIQ",
-        "sub": "github|16726304",
         "updated_at": "2023-01-21T17:22:09.535Z"
     }
 }
@@ -54,3 +56,17 @@ With a successful response you can consider the user as logged in. You will get 
 
 ## 7.
 Use HTTP://localhost:3010/api/users/me to retrieve the profile at another time.
+**Request:**
+curl --location --request GET 'localhost:3010/api/users/me' \
+--header 'Cookie: access_token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwiaXNzIjoiaHR0cHM6Ly9kZXYtZXN6Nm13dG5lcmVra3lpNS5ldS5hdXRoMC5jb20vIn0..Y-YVofWsKZq5fR3h.Cene8_gy0gtjjVu1yL7r32EL3E7bAF0wTi35zsYoq9cy-Fvfnr1XPJ5iOGNWTz0-9Xfwni86155nx8BlcXr9ITNytmUXFctg4eqqKPvp44As0vtGNPHdiNUuQFW0sADns3urzZJ9vtQaztrFQdHImrIEZMMP_S_fugt9eAR7BGnn-iBgmZgvW-xA_7TmKRTgJTPs_oAEhkUsh0hUCqu1Ju88haXVh9xPW6lSxPEPaGCZJhrOZep3ACvm9YDnjDzS1qeDFHE90v547LExdJjcKlaa2W3smcNJQGynwEecoVOwsQbuI8QKVMSR_oqs.PBEkx0caSkPBegOgVwhkCw; secure; httpOnly; sameSite=Lax;'
+
+**Response:**
+```json
+{
+    "sub": "github|16726304",
+    "nickname": "reindert-vetter",
+    "name": "Reindert",
+    "picture": "https://avatars.githubusercontent.com/u/16726304?v=4",
+    "updated_at": "2023-01-21T17:22:09.535Z"
+}
+```
