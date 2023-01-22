@@ -1,4 +1,4 @@
-## 1. 
+## 1. Get redirect url
 The customer enters the admin, but must first log in.
 Make an API request to get a valid URL.
 
@@ -15,17 +15,19 @@ curl --location --request GET 'localhost:3010/api/login' \
 }
 ```
 
-## 2.
+## 2. Redirect
 You must redirect the user to that URL so that the user can log in.
 
-## 3.
+## 3. Go to callback page
 The user goes to http://localhost:8000/auth/callback?code=example_code321&state=example_state321 after logging in. We can determine the URL ourselves but it must be changed in Auth0 and in .env.auth AUTH0_CALLBACK_URL.
 
-## 4.
-Check if the `state` in the response body from step 1 is the same as the URL parameter `state` in step 3. If those 2 states are not the same, then there is a security problem. Then it is good te show an error.
+## 4. Check state
+Check (with javascript) if the `state` in the response body from step 1 is the same as the URL parameter `state` in step 3. If those 2 states are not the same, then there is a security problem. Then it is good te show an error.
 
 ## 5.
-Make a call to get an access token. With that token you can make all subsequent calls. Use the code from step 3 (in the URL parameter) in this request. With a successful response you can consider the user as logged in. You will immediately receive the profile of the user in the response.
+Make a call to retrieve the access token. With a successful response you can consider the user as logged in. You will get the profile of the user. But what ensures that the customer is logged in is the response header `Set-Cookie` with the access token. Because of `httpOnly` you cannot read it using javascript. If all goes well, that cookie will automatically be used in every subsequent request.
+
+> This is the most secure. But we may need to make the development environment less secure with the header. For example, we could omit 'secure' from the cookie. Then it is also allowed not to use ssl (https) in combination with the cookie.
 
 **Request:**
 ```curl
@@ -52,9 +54,6 @@ curl --location --request GET 'localhost:3010/api/callback?code=example_code321'
 ```
 
 ## 6.
-With a successful response you can consider the user as logged in. You will get the profile of the user. But what ensures that the customer is logged in is the response header `Set-Cookie`. Because of `httpOnly` you cannot read it using javascript. If all goes well, that cookie will automatically be used in every subsequent request.
-
-## 7.
 Use HTTP://localhost:3010/api/users/me to retrieve the profile at another time.
 **Request:**
 ```curl
