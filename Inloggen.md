@@ -41,7 +41,5 @@ curl --location --request GET 'localhost:3010/api/callback?code=example_code321'
     }
 }
 ```
-6. Store the access token in a cookie. For example `secure;` may not be possible on localhost (without https). That must be given on production.
-```
-Cookie: access_token=erthbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwiaXNzIjoiaHR0cHM6Ly9kZXYtZXN6Nm13dG5lcmVra3lpNS5ldS5hdXRoMC5jb20vIn0..f8BMZKoWe1iB5BoJ.FHSeMfIl3v0Fe2agK1-7ZKFRaBEYZ8igu8m67vCUEJRsVeopGhvvu1Qpn9KaY45gGB4QPHmmlFWQemzTE2wPdnmnHbuoN54S_s3acYi79ca8aTnOkEsUn3bGIkkmyHg9W-xmKJi-wv5lkflFsA5VbPbL1b114JcpwKdwfDQdD7VXAYp1c5jVTkCxwU_D5ld7XCLDNkcYPFKpbXhbdBE-8zuugU8LX5s5kU7TNkPQOCQozWUtclVLRSgZYwE9CR4rmsvRmcu-ubu3kaoy4yUpHw2rb_fetJbVNhHeIRQadAN4KO7UlzP2sSvWjmea.BK06Per63tbFMMuZpwg_Pg; secure; httpOnly; sameSite=Lax;
-```
+6. With a successful response you can consider the user as logged in. You will get the profile of the user. But what ensures that the customer is logged in is the response header `Set-Cookie`. Because of `httpOnly` you cannot read it using javascript. If all goes well, that cookie will automatically be used in every subsequent request.
+
