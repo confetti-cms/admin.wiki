@@ -43,3 +43,4 @@ curl --location --request GET 'localhost:3010/api/callback?code=example_code321'
 ```
 6. With a successful response you can consider the user as logged in. You will get the profile of the user. But what ensures that the customer is logged in is the response header `Set-Cookie`. Because of `httpOnly` you cannot read it using javascript. If all goes well, that cookie will automatically be used in every subsequent request.
 
+7. Use HTTP://localhost:3010/api/users/me to retrieve the profile at another time.
