@@ -57,8 +57,10 @@ With a successful response you can consider the user as logged in. You will get 
 ## 7.
 Use HTTP://localhost:3010/api/users/me to retrieve the profile at another time.
 **Request:**
+```curl
 curl --location --request GET 'localhost:3010/api/users/me' \
---header 'Cookie: access_token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwiaXNzIjoiaHR0cHM6Ly9kZXYtZXN6Nm13dG5lcmVra3lpNS5ldS5hdXRoMC5jb20vIn0..Y-YVofWsKZq5fR3h.Cene8_gy0gtjjVu1yL7r32EL3E7bAF0wTi35zsYoq9cy-Fvfnr1XPJ5iOGNWTz0-9Xfwni86155nx8BlcXr9ITNytmUXFctg4eqqKPvp44As0vtGNPHdiNUuQFW0sADns3urzZJ9vtQaztrFQdHImrIEZMMP_S_fugt9eAR7BGnn-iBgmZgvW-xA_7TmKRTgJTPs_oAEhkUsh0hUCqu1Ju88haXVh9xPW6lSxPEPaGCZJhrOZep3ACvm9YDnjDzS1qeDFHE90v547LExdJjcKlaa2W3smcNJQGynwEecoVOwsQbuI8QKVMSR_oqs.PBEkx0caSkPBegOgVwhkCw; secure; httpOnly; sameSite=Lax;'
+--header 'Cookie: access_token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwiaXNzIjoiaHR0cHM6Ly9kZXYtZXN6Nm13dG5lcmVra3lpNS5ldS5hdXRoMC5jb20vIn0..Y-YVofWsKZq5fR3h.Cene8_gy0gtjjVu1yL7r32EL3E7bAF0wTi35zsYoq9cy-Fvfnr1XPJ5iOGNWTz0-9Xfwni86155nx8BlcXr9ITNytmUXFctg4eqqKPvp44As0vtGNPHdiNUuQFW0sADns3urzZJ9vtQaztrFQdHImrIEZMMP_S_fugt9eAR7BGnn-iBgmZgvW-xA_7TmKRTgJTPs_ouihkUsh0hUCqu1Ju88haXVh9xPW6lSxPEPaGCZJhrOZep3ACvm9YDnjDzS1qeDFHE90v547LExdJjcKlaa2W3smcNJQGynwEecoVOwsQbuI8QKVMSR_oqs.PBEkx0caSkPBegOgVwhkCw; secure; httpOnly; sameSite=Lax;'
+```
 
 **Response:**
 ```json
