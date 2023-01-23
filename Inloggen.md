@@ -53,7 +53,7 @@ curl --location --request GET 'localhost:3010/api/callback?code=example_code321'
 }
 ```
 
-## 6.
+## 6. Get profile
 Use HTTP://localhost:3010/api/users/me to retrieve the profile at another time.
 **Request:**
 ```curl
