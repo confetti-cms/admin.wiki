@@ -16,7 +16,7 @@ curl --location --request GET 'localhost:3010/api/login' \
 ```
 
 ## 2. Redirect
-You must redirect the user to that URL so that the user can log in.
+Save `state` in a cookie for step 4. You must redirect the user to that URL so that the user can log in.
 
 ## 3. Go to callback page
 The user goes to http://localhost:8000/auth/callback?code=example_code321&state=example_state321 after logging in. We can determine the URL ourselves but it must be changed in Auth0 and in .env.auth AUTH0_CALLBACK_URL.
