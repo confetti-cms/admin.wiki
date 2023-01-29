@@ -25,9 +25,7 @@ The user goes to http://localhost:8000/auth/callback?code=example_code321&state=
 Check (with javascript) if the `state` in the response body from step 1 is the same as the URL parameter `state` in step 3. If those 2 states are not the same, then there is a security problem. Then it is good te show an error.
 
 ## 5. Generate the access token
-Make a call to retrieve the access token. With a successful response you can consider the user as logged in. You will get the profile of the user. But what ensures that the customer is logged in is the response header `Set-Cookie` with the access token. Because of `httpOnly` you cannot read it using javascript. If all goes well, that cookie will automatically be used in every subsequent request.
-
-> This is the most secure. But we may need to make the development environment less secure with the header. For example, we could omit 'secure' from the cookie. Then it is also allowed not to use ssl (https) in combination with the cookie.
+Make a call to retrieve the access token. With a successful response you can consider the user as logged in. You will get the profile of the user. But what ensures that the customer is logged in is the response body with the`access_token`. Store the access token in a cookie. For a maximum of 10 hours and only on the current domain. Later we will have to use httpOnly cookies.
 
 **Request:**
 ```curl
