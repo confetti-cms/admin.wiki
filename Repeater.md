@@ -45,7 +45,7 @@ Component keys are there to receive the input fields and the content keys to sto
         "decorations": [
             {
                 "type": "label",
-                "data":": {
+                "data": {
                     "value": "Footer",
                 }
             }
