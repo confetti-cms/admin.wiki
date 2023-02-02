@@ -86,7 +86,7 @@ Door type menu_left kan je weten welke menu item je hebt geselecteerd. Verder he
         "type": "url",
         "data": {
           "target": "self",
-          "value": "https://admin.confetti-cms.com/pages/page/123e4567-e89b-12d3-a456-426614174000"
+          "value": "https://admin.confetti-cms.com/pages/123e4567-e89b-12d3-a456-426614174000"
         }
       }
     ],
@@ -100,7 +100,7 @@ Door type menu_left kan je weten welke menu item je hebt geselecteerd. Verder he
   },
   {
     "parent_key": "pages",
-    "key": "pages.list",
+    "key": "pages.page#",
     "type": "list",
     "decorations": [
       {
@@ -109,27 +109,27 @@ Door type menu_left kan je weten welke menu item je hebt geselecteerd. Verder he
           "columns": [
             {
               "label": "Active",
-              "key": "pages.page.active"
+              "key": "pages.page#.active"
             },
             {
               "label": "Title",
-              "key": "pages.page.title"
+              "key": "pages.page#.title"
             },
             {
               "label": "Slug",
-              "key": "pages.page.slug"
+              "key": "pages.page#.slug"
             }
           ],
           "actions": [
             {
               "type": "delete",
               "target": "remove",
-              "url": "https://admin.confetti-cms.com/pages/page/123e4567-e89b-12d3-a456-426614174000"
+              "url": "https://admin.confetti-cms.com/pages/123e4567-e89b-12d3-a456-426614174000"
             },
             {
               "type": "edit",
               "target": "self",
-              "url": "https://admin.confetti-cms.com/pages/page/123e4567-e89b-12d3-a456-426614174000"
+              "url": "https://admin.confetti-cms.com/pages/123e4567-e89b-12d3-a456-426614174000"
             }
           ]
         }
