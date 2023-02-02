@@ -3,7 +3,7 @@
 ## FormKit
 https://formkit.com/inputs/repeater
 
-## Using UUID and #
+## Using UUID and \#
 
 You have 2 different keys:
 **Component key** example:
