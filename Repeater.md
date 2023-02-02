@@ -33,7 +33,8 @@ https://formkit.com/inputs/repeater
             {
                 "type": "label",
                 "data":": {
-                "value": "Footer"
+                    "value": "Footer",
+                }
             }
         ],
         "source": {
