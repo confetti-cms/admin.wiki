@@ -3,6 +3,19 @@
 ## FormKit
 https://formkit.com/inputs/repeater
 
+## Using UUID and #
+
+You have 2 different keys:
+**Component key** example:
+`footer.socials#.url`
+
+**Content key** example:
+`footer.socials#e31dccee-5f38-4a94-bec0-d5e35568214b.url`
+
+Component keys are there to receive the input fields and the content keys to store specific values. We use the `#` when an UUID is necessary to store a value.
+
+> I have to use something like a `#` because otherwise it is difficult to replace `footer.socials#e31dccee-5f38-4a94-bec0-d5e35568214b.url` with `footer_menu.socials#e31dccee-5f38-4a94-bec0-d5e35568214b.url` if a component key has been modified in the blade files.
+
 ## Example
 
 ```blade
