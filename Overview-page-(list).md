@@ -1,4 +1,4 @@
-## Example (with 3 sections)
+## Example
 
 ```blade
 {{-- index.blade.php --}}
