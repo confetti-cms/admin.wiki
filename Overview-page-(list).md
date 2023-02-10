@@ -1,4 +1,5 @@
 ## Example
+⚠️ For now, we are not implementing pagination yet
 
 ```blade
 {{-- index.blade.php --}}
@@ -8,7 +9,6 @@
     $pages->button()->new();
     // Generate a list with 3 columns for the pages overview
     $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit();
-    $pages->pagination();
 
     // Get current page
     $page = $pages->toOne('page')->where('slug' , request()->slug())->first();
@@ -47,7 +47,7 @@ By type menu_left you can know which menu item you have selected. Other than tha
         "data": {
           "method": "direct",
           "label": "Pages",
-          "url": "https://admin.confetti-cms.com/pages"
+          "url": "pages"
         }
       },
       {
@@ -86,7 +86,7 @@ By type menu_left you can know which menu item you have selected. Other than tha
         "type": "url",
         "data": {
           "target": "self",
-          "value": "https://admin.confetti-cms.com/pages/123e4567-e89b-12d3-a456-426614174000"
+          "value": "pages.page#"
         }
       }
     ],
@@ -124,44 +124,15 @@ By type menu_left you can know which menu item you have selected. Other than tha
             {
               "type": "delete",
               "target": "remove",
-              "url": "https://admin.confetti-cms.com/pages/123e4567-e89b-12d3-a456-426614174000"
+              "url": "pages.page#"
             },
             {
               "type": "edit",
               "target": "self",
-              "url": "https://admin.confetti-cms.com/pages/123e4567-e89b-12d3-a456-426614174000"
+              "url": "pages.page#"
             }
           ]
         }
-      }
-    ],
-    "source": {
-      "directory": "",
-      "file": "index.blade.php",
-      "line": 2,
-      "from": 0,
-      "to": 0
-    }
-  },
-  {
-    "parent_key": "pages",
-    "key": "pages.pagination",
-    "type": "pagination",
-    "decorations": [
-      {
-        "type": "page",
-        "data": [
-          {
-            "index": 1,
-            "label": "1",
-            "url": "https://admin.confetti-cms.com/pages?page=1"
-          },
-          {
-            "index": 2,
-            "label": "2",
-            "url":  "https://admin.confetti-cms.com/pages?page=2"
-          }
-        ]
       }
     ],
     "source": {
