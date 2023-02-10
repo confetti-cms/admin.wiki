@@ -8,7 +8,7 @@
 
     $pages->button('add_page')->new('page');
     // Generate a list with 3 columns for the pages overview
-    $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit();
+    $pages->list('page')->columns(['active', 'title', 'slug'])->delete()->edit();
 
     // Get current page
     $page = $pages->toOne('page')->where('slug' , request()->slug())->first();
