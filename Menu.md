@@ -13,10 +13,10 @@
 @section('footer')
     @php($footer = section('footer'))
     <footer>
-        @foreach($footer->multiple('columns')->min(2)->max(3) as $column)
+        @foreach($footer->list('columns')->min(2)->max(3) as $column)
             <div class="item">
                 <ul>
-                    @foreach($column->multiple('rows')->min(1)->max(5) as $item)
+                    @foreach($column->list('rows')->min(1)->max(5) as $item)
                         @php($link = $item->select('link_to')->fromSection('page'))
                         <li><a href="{{ $link->slug }}">{{ $link->title }}</a></li>
                     @endforeach
@@ -31,12 +31,8 @@
     $pages = section('pages');
 
     $pages->button()->new();
-    // Generate a list with 3 columns for the pages overview
-    $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit();
-    $pages->pagination();
-
-    // Get current page
-    $page = $pages->toOne('page')->where('slug' , request()->slug())->first();
+    // Generate a list with 3 columns for the pages overview & get current page
+    $page = $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit()->where('slug' , request()->slug())->first();
 
     // Define de fields for every page
     $title = $page->text('title')->min(2)->max(300)->required();
