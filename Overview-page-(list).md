@@ -7,7 +7,7 @@
     $pages = section('pages');
 
     $pages->button('add_page')->new('page');
-    // Generate a list with 3 columns for the pages overview & get the matched page
+    // Generate a list with 3 columns for the pages overview & get the current page
     $page = $pages->list('page')->columns(['active', 'title', 'slug'])->delete()->edit()
                   ->where('slug' , request()->slug())->first();
 
