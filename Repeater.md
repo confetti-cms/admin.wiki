@@ -24,7 +24,7 @@ Component keys are there to receive the input fields and the content keys to sto
     <footer>
         <div class="container">
             <h3>{{ $column->text('title') }}</h3>
-            @foreach($footer->multiple('socials')->min(2)->max(7) as $button)
+            @foreach($footer->list('socials')->min(2)->max(7) as $button)
                 <a href="{{ $button->url('url') }}">
                     <img src="{{ $button->image('image') }}">
                 </a>
@@ -81,7 +81,7 @@ Component keys are there to receive the input fields and the content keys to sto
     {
         "parent_key": "footer",
         "key": "footer.socials#",
-        "type": "repeater",
+        "type": "list",
         "decorations": [
             {
                 "type": "label",
