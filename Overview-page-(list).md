@@ -15,7 +15,7 @@
 
     // Define de fields for every page
     $title = $page->text('title')->min(2)->max(300)->required();
-    $page->text('slug')->regex('^[\w\-_]*$')->help('Characters, _ or -')->unique()->default($title);
+    $page->text('slug')->regex('^[\w\-_]*$')->help('Characters _ or -')->unique()->default($title);
     $page->checkbox('active');
     $page->select('template')->fromDirectory('views.templates');
 @endphp
