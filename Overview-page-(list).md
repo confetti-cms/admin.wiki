@@ -6,7 +6,7 @@
 @php
     $pages = section('pages');
 
-    $pages->button()->new();
+    $pages->button('add_page')->new('page');
     // Generate a list with 3 columns for the pages overview
     $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit();
 
@@ -67,19 +67,13 @@ By type menu_left you can know which menu item you have selected. Other than tha
   },
   {
     "parent_key": "pages",
-    "key": "pages.button_new",
+    "key": "pages.add_page",
     "type": "button",
     "decorations": [
       {
         "type": "label",
         "data": {
           "value": "Add pages"
-        }
-      },
-      {
-        "type": "style",
-        "data": {
-          "value": "primary"
         }
       },
       {
