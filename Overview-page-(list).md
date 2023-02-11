@@ -8,7 +8,7 @@
 
     $pages->button('add_page')->new('page');
     // Generate a list with 3 columns for the pages overview & get the current page
-    $page = $pages->list('page')->columns(['active', 'title', 'slug'])->delete()->edit()
+    $page = $pages->list('page')->columns(['active', 'title', 'slug'])->buttonDelete()->buttonEdit()
                   ->where('slug' , request()->slug())->first();
 
     // Define de fields for every page
