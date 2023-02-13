@@ -7,7 +7,7 @@ All possible keys in an object will always be present. In an array, you do not g
 [
   {
     "parent_key": "",
-    "key": "pages",
+    "key": "section.pages",
     "type": "section",
     "decorations": [
       {
@@ -27,7 +27,7 @@ All possible keys in an object will always be present. In an array, you do not g
   },
   {
     "parent_key": "pages",
-    "key": "pages.intro",
+    "key": "section.pages.intro",
     "type": "group",
     "decorations": [
       {
@@ -47,7 +47,7 @@ All possible keys in an object will always be present. In an array, you do not g
   },
   {
     "parent_key": "pages.intro",
-    "key": "pages.intro.shape",
+    "key": "section.pages.intro.shape",
     "type": "select",
     "decorations": [
       {
