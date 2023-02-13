@@ -11,7 +11,7 @@ All possible keys in an object will always be present. In an array, you do not g
     "type": "section",
     "decorations": [
       {
-        "type": "label",
+        "type": "object",
         "data": {
           "object_name": "19d2d8b610f7e538c42674286011fb66b63acb32"
         }
