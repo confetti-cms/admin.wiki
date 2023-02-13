@@ -7,7 +7,7 @@ All possible keys in an object will always be present. In an array, you do not g
 [
   {
     "parent_key": "object",
-    "key": "object.pages",
+    "key": "object.views.home.blade.php",
     "type": "section",
     "decorations": [
       {
