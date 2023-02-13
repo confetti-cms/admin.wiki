@@ -40,7 +40,7 @@ Component keys are there to receive the input fields and the content keys to sto
 [
     {
         "parent_key": "",
-        "key": "footer",
+        "key": "section.footer",
         "type": "section",
         "decorations": [
             {
@@ -60,7 +60,7 @@ Component keys are there to receive the input fields and the content keys to sto
     },
     {
         "parent_key": "footer",
-        "key": "footer.title",
+        "key": "section.footer.title",
         "type": "text",
         "decorations": [
             {
@@ -80,7 +80,7 @@ Component keys are there to receive the input fields and the content keys to sto
     },
     {
         "parent_key": "footer",
-        "key": "footer.socials#",
+        "key": "section.footer.socials#",
         "type": "list",
         "decorations": [
             {
@@ -112,7 +112,7 @@ Component keys are there to receive the input fields and the content keys to sto
     },
     {
         "parent_key": "footer.socials#",
-        "key": "footer.socials#.url",
+        "key": "section.footer.socials#.url",
         "type": "url",
         "decorations": [
             {
@@ -132,7 +132,7 @@ Component keys are there to receive the input fields and the content keys to sto
     },
     {
         "parent_key": "footer.socials#",
-        "key": "footer.socials#.icon",
+        "key": "section.footer.socials#.icon",
         "type": "image",
         "decorations": [
             {
