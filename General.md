@@ -6,7 +6,27 @@ All possible keys in an object will always be present. In an array, you do not g
 ```json
 [
   {
-    "parent_key": "",
+    "parent_key": "object",
+    "key": "object.pages",
+    "type": "section",
+    "decorations": [
+      {
+        "type": "label",
+        "data": {
+          "object_name": "19d2d8b610f7e538c42674286011fb66b63acb32"
+        }
+      }
+    ],
+    "source": {
+      "directory": "views",
+      "file": "home.blade.php",
+      "line": 43,
+      "from": 27,
+      "to": 34
+    }
+  },
+  {
+    "parent_key": "section",
     "key": "section.pages",
     "type": "section",
     "decorations": [
@@ -93,7 +113,8 @@ The section arises because the helper function `section(...)` has been called. T
 
 ### Objects
 
-The object prefix is used if it is a file. This component contains a decoration of type "object_name". "Object Names" is in GitHub a concept: An object name consists of a hash created by the contents of a file.
+The object prefix is used if it is a file. This component contains a decoration of type "object_name". "Object Names" is in GitHub a concept: An object name consists of a hash created by the contents of a file. Warning. This hash is made in an old way (SHA-1) and is insecure. So don't just use this hash in a way that a user can see.
+> https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
 
 ## JSON:API
 We cannot use the JSON:API standard because we want to save a file with supplied components in 1 request. This is possible in a fairly new version, but is not possible at all in libraries.
