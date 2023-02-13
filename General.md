@@ -83,6 +83,18 @@ All possible keys in an object will always be present. In an array, you do not g
 
 ```
 
+## Key prefix
+
+All components have a prefix. This is to differentiate between the different components.
+
+### Section
+
+The section arises because the helper function `section(...)` has been called. This will usually be used to show fields in the admin.
+
+### Objects
+
+The object prefix is used if it is a file. This component contains a decoration of type "object_name". "Object Names" is in GitHub a concept: An object name consists of a hash created by the contents of a file.
+
 ## JSON:API
 We cannot use the JSON:API standard because we want to save a file with supplied components in 1 request. This is possible in a fairly new version, but is not possible at all in libraries.
 > See https://jsonapi.org/ext/atomic/
