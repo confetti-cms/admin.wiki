@@ -14,7 +14,7 @@ $feature->select('shape')->options(['cycle','square'])
 
   {
     "parent_key": "intro",
-    "key": "intro.shape",
+    "key": "section.intro.shape",
     "type": "select",
     "decorations": [
       {
@@ -166,7 +166,3 @@ $employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 
       ...
 ```
 You can get all movies from an endpoint. In that endpoint it will also become clear which data you should show.
-
-
-
-
