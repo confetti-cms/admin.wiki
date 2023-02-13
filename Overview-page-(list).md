@@ -37,7 +37,7 @@ By type menu_left you can know which menu item you have selected. Other than tha
 [
   {
     "parent_key": "",
-    "key": "pages",
+    "key": "section.pages",
     "type": "section",
     "decorations": [
       {
@@ -65,7 +65,7 @@ By type menu_left you can know which menu item you have selected. Other than tha
   },
   {
     "parent_key": "pages",
-    "key": "pages.add_page",
+    "key": "section.pages.add_page",
     "type": "button",
     "decorations": [
       {
@@ -92,7 +92,7 @@ By type menu_left you can know which menu item you have selected. Other than tha
   },
   {
     "parent_key": "pages",
-    "key": "pages.page#",
+    "key": "section.pages.page#",
     "type": "list",
     "decorations": [
       {
