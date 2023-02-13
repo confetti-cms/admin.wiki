@@ -14,7 +14,7 @@ $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
 
   {
     "parent_key": "intro",
-    "key": "intro.title",
+    "key": "section.intro.title",
     "type": "text",
     "decorations": [
       {
@@ -87,5 +87,3 @@ $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
 ]
 
 ```
-
-
