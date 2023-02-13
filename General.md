@@ -113,7 +113,7 @@ The section arises because the helper function `section(...)` has been called. T
 
 ### Objects
 
-The object prefix is used if it is a file. This component contains a decoration of type "object_name". "Object Names" is in GitHub a concept: An object name consists of a hash created by the contents of a file. This hash is made in an old way (SHA-1) and is insecure. So don't just use this hash in a way that a user can see.
+The object prefix is used to be a reference to a file. This component contains a decoration of type "object_name". "Object Names" is in GitHub a concept: An object name consists of a hash created by the contents of a file. This hash is made in an old way (SHA-1) and is insecure. So don't just use this hash in a way that a user can see.
 > https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
 
 ## JSON:API
