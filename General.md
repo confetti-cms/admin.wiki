@@ -8,10 +8,10 @@ All possible keys in an object will always be present. In an array, you do not g
   {
     "parent_key": "object",
     "key": "object.views.home.blade.php",
-    "type": "section",
+    "type": "object",
     "decorations": [
       {
-        "type": "object",
+        "type": "object_name",
         "data": {
           "name": "19d2d8b610f7e538c42674286011fb66b63acb32"
         }
