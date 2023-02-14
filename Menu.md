@@ -38,7 +38,7 @@
     $title = $page->text('title')->min(2)->max(300)->required();
     $page->text('slug')->urlFriendly()->unique()->default($title);
     $page->checkbox('active');
-    $page->select('template')->fromDirectory('views.templates');
+    $page->select('template')->fromDirectory('/views/templates');
 @endphp
 @if($page->active)
     {{-- Include the chosen view and allow extra fields. --}}
