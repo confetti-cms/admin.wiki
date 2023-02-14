@@ -20,9 +20,9 @@ All possible keys in an object will always be present. In an array, you do not g
     "source": {
       "directory": "views",
       "file": "home.blade.php",
-      "line": 43,
-      "from": 27,
-      "to": 34
+      "line": 0,
+      "from": 0,
+      "to": 0
     }
   },
   {
