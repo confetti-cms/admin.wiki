@@ -1,17 +1,18 @@
 ## FormKit
+
 ![image](https://user-images.githubusercontent.com/16726304/202295236-4ff291cc-e15d-49ed-8a4a-7ccef7bf122f.png)
 https://formkit.com/inputs/select
 
 ## Example raw options auto-generate label
+
 ```php
 $feature->select('shape')->options(['cycle','square'])
 ```
 
 ## Confetti Schema
+
 ```json
 [
-  ...
-
   {
     "parent_key": "intro",
     "key": "section.intro.shape",
@@ -75,14 +76,20 @@ $feature->select('shape')->options(['cycle','square'])
 ```
 
 ## Example define key and label
+
 ```php
 $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 ```
 
 ## Confetti Schema
-```json
-      ...
 
+```json
+[
+  {
+    "parent_key": "intro",
+    "key": "section.intro.shape",
+    "type": "select",
+    "decorations": [
       {
         "type": "options",
         "data": {
@@ -95,74 +102,112 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
               "key": "shape2",
               "label": "Square"
             }
-          }
-        ]
+          ]
+        }
       }
+    ]
+  }
+]
 
-      ...
 ```
 
-## Example by file names
+## Example by directory
+
 ```php
-$feature->select('logo')->fromDirectory('logos')
+$feature->select('logo')->byDirectory('/logos')
 ```
 
 ## Confetti Schema
-```json
-      ...
 
+```json
+[
+  {
+    "parent_key": "section.feature",
+    "key": "section.feature.logo",
+    "type": "select",
+    "decorations": [
       {
-        "type": "files",
+        "type": "byDirectory",
         "data": {
           "options": [
             {
-              "key": "logo-potlodenfabriek.png",
-              "label": "Logo potlodenfabriek",
-              "file": "https://potlodenfabriek.nl/assets/logos/logo-potlodenfabriek.png",
-              "object_name": "ph938t3w4ghp943g89pr0u2r4ghloifhg3g"
+              "key": "logos.big_logo.svg",
+              "label": "Big logo"
             },
             {
-              "key": "logo-pennenfabriek.png",
-              "label": "Logo pennenfabriek",
-              "file": "https://pennenfabriek.nl/assets/logos/logo-pennenfabriek.png",
-              "object_name": "h9f43l83t0u954bdfb98hg4bgsfuhug3ghj"
+              "key": "logos.small_logo.svg",
+              "label": "Small logo"
             }
-          }
-        ]
+          ]
+        }
       }
-
-      ...
+    ]
+  }
+]
 ```
-You can get the file by `url` or get more information about the file with the object_name
 
-## Example by data
+## Example by directory with variables (template)
+
+```php
+$feature->select('template')->byDirectory('/templates')
+```
+```blade
+// Located in /templates/home.blade.php
+@php ($template = extends($page))
+{{ $template->text('text') }}
+```
+
+## Confetti Schema
+:warning: Todo
+```json
+[
+  {
+    "parent_key": "section.feature",
+    "key": "section.feature.logo",
+    "type": "select",
+    "decorations": [
+      {
+        "type": "byDirectory",
+        "data": {
+          "options": [
+            {
+              "key": "logos.big_logo.svg",
+              "label": "Big logo"
+            },
+            {
+              "key": "logos.small_logo.svg",
+              "label": "Small logo"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
+```
+
+## Example by other section
 
 ![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
 
-Here we assume that there is another section where movies have been added with a number of stars. We only want to be able to select films with more than 2 stars here.
+Here we assume that there is another section where movies have been added with a number of stars. We only want to be
+able to select films with more than 2 stars here.
 
 ```php
 $employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 2)
 ```
 
 ## Confetti Schema
+
 ```json
-      ...
 
-      {
-        "type": "rest_v1",
-        "data": {
-          "endpoint": "https://api.movie-lovers.com/sections/movies?where=stars>2",
-          "queries": [
-            {
-              "type":  "where",
-              "condition": ">",
-              "value": 2
-            }
-          }
-        ]
-      }
+{
+  "type": "rest_v1",
+  "data": {
+    "endpoint": "https://api.movie-lovers.com/sections/structure/components?key_prefix=section.movies&where=stars>2"
+  }
+}
 
-      ...
 ```
+
 You can get all movies from an endpoint. In that endpoint it will also become clear which data you should show.
