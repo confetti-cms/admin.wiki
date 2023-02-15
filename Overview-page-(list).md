@@ -13,11 +13,11 @@
     $title = $page->text('title')->min(2)->max(300)->required();
     $page->text('slug')->regex('^[\w\-_]*$')->help('Characters, `_` or `-`')->unique()->default($title);
     $page->checkbox('active');
-    $page->select('template')->fromDirectory('/views/templates');
+    $template = $page->select('template')->fromDirectory('/views/templates');
 @endphp
 @if($page->active)
     {{-- Include the chosen view and allow extra fields. --}}
-    @include($page->template, ['page', $page])
+    @include($template, ['template', $template])
 @else
     @include('errors.404')
 @endif
