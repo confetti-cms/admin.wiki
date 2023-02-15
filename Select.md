@@ -154,7 +154,7 @@ $template = $page->select('template')->byDirectory('/templates')
 ```
 ```blade
 // Located in /templates/home.blade.php
-@php ($template = on($template))
+@php ($template = on($template)->label('Homepage'))
 {{ $template->text('title') }}
 ```
 
@@ -172,12 +172,12 @@ $template = $page->select('template')->byDirectory('/templates')
                 "data": {
                     "options": [
                     {
-                        "key": "logos.big_logo.svg",
-                        "label": "Big logo"
+                        "key": ".home",
+                        "label": "Homepage"
                     },
                     {
-                        "key": "logos.small_logo.svg",
-                        "label": "Small logo"
+                        "key": ".contact",
+                        "label": "Contact"
                     }
                     ]
                 }
