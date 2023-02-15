@@ -1,139 +1,214 @@
-## Example
-⚠️  For now, we are not implementing pagination yet
+## FormKit
 
-```blade
-{{-- index.blade.php --}}
-@php
-    $pages = section('pages');
+![image](https://user-images.githubusercontent.com/16726304/202295236-4ff291cc-e15d-49ed-8a4a-7ccef7bf122f.png)
+https://formkit.com/inputs/select
 
-    $pages->button('add_page')->new('page');
-    // Generate a list with 3 columns for the pages overview & get the current page
-    $page = $pages->list('page')->columns(['active', 'title', 'slug'])->buttonDelete()->buttonEdit()
-                  ->where('slug' , request()->slug())->first();
+## Example raw options auto-generate label
 
-    // Define de fields for every page
-    $title = $page->text('title')->min(2)->max(300)->required();
-    $page->text('slug')->regex('^[\w\-_]*$')->help('Characters, `_` or `-`')->unique()->default($title);
-    $page->checkbox('active');
-    $page->select('template')->fromDirectory('/views/templates');
-@endphp
-@if($page->active)
-    {{-- Include the chosen view and allow extra fields. --}}
-    @include($page->template, ['page', $page])
-@else
-    @include('errors.404')
-@endif
+```php
+$feature->select('shape')->options(['cycle','square'])
 ```
 
 ## Confetti Schema
 
-> GET /components?key_path=pages
+```json
+[
+{
+    "parent_key": "intro",
+    "key": "section.intro.shape",
+    "type": "select",
+    "decorations": [
+    {
+        "type": "label",
+        "data": {
+            "value": "Shape"
+        }
+    },
+    {
+        "type": "default",
+        "data": {
+            "value": "cycle"
+        }
+    },
+    {
+        "type": "help",
+        "data": {
+            "value": "Type here the title intro title"
+        }
+    },
+    {
+        "type": "prefix",
+        "data": {
+            "image_url": "https://confetti-cms.com/assets/icon_shape.png"
+        }
+    },
+    {
+        "type": "suffix",
+        "data": {
+            "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
+        }
+    },
+    {
+        "type": "options",
+        "data": {
+            "options": [
+            {
+                "key": "cycle",
+                "label": "Cycle"
+            },
+            {
+                "key": "square",
+                "label": "Square"
+            }
+            ]
+        }
+    }
+    ],
+    "source": {
+        "directory": "views",
+        "file": "home.blade.php",
+        "line": 43,
+        "from": 27,
+        "to": 34
+    }
+}
+]
+```
 
-By type menu_left you can know which menu item you have selected. Other than that you don't need it here.
-`self` is a normal link
-`delete` is an API endpoint with HTTP method DELETE
+## Example define key and label
+
+```php
+$feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
+```
+
+## Confetti Schema
 
 ```json
 [
-  {
-    "parent_key": "",
-    "key": "section.pages",
-    "type": "section",
+{
+    "parent_key": "intro",
+    "key": "section.intro.shape",
+    "type": "select",
     "decorations": [
-      {
-        "type": "menu_left",
+    {
+        "type": "options",
         "data": {
-          "method": "direct",
-          "label": "Pages",
-          "url": "pages"
-        }
-      },
-      {
-        "type": "label",
-        "data": {
-          "value": "Pages"
-        }
-      }
-    ],
-    "source": {
-      "directory": "",
-      "file": "index.blade.php",
-      "line": 2,
-      "from": 0,
-      "to": 0
-    }
-  },
-  {
-    "parent_key": "pages",
-    "key": "section.pages.add_page",
-    "type": "button",
-    "decorations": [
-      {
-        "type": "label",
-        "data": {
-          "value": "Add pages"
-        }
-      },
-      {
-        "type": "url",
-        "data": {
-          "target": "self",
-          "value": "pages.page#"
-        }
-      }
-    ],
-    "source": {
-      "directory": "",
-      "file": "index.blade.php",
-      "line": 2,
-      "from": 0,
-      "to": 0
-    }
-  },
-  {
-    "parent_key": "pages",
-    "key": "section.pages.page#",
-    "type": "list",
-    "decorations": [
-      {
-        "type": "columns",
-        "data": {
-          "columns": [
+            "options": [
             {
-              "label": "Active",
-              "key": "pages.page#.active"
+                "key": "shape1",
+                "label": "Cycle"
             },
             {
-              "label": "Title",
-              "key": "pages.page#.title"
-            },
-            {
-              "label": "Slug",
-              "key": "pages.page#.slug"
+                "key": "shape2",
+                "label": "Square"
             }
-          ],
-          "actions": [
+            ]
+        }
+    }
+    ]
+}
+]
+
+```
+
+## Example by directory
+
+```php
+$feature->select('logo')->byDirectory('/logos')
+```
+
+## Confetti Schema
+
+```json
+[
+{
+    "parent_key": "section.feature",
+    "key": "section.feature.logo",
+    "type": "select",
+    "decorations": [
+    {
+        "type": "byDirectory",
+        "data": {
+            "options": [
             {
-              "type": "delete",
-              "target": "remove",
-              "url": "pages.page#"
+                "key": "logos.big_logo.svg",
+                "label": "Big logo"
             },
             {
-              "type": "edit",
-              "target": "self",
-              "url": "pages.page#"
+                "key": "logos.small_logo.svg",
+                "label": "Small logo"
             }
-          ]
+            ]
         }
-      }
-    ],
-    "source": {
-      "directory": "",
-      "file": "index.blade.php",
-      "line": 2,
-      "from": 0,
-      "to": 0
     }
-  }
+    ]
+}
 ]
 ```
+
+## Example by directory with variables (template)
+
+```php
+$template = $page->select('template')->byDirectory('/templates')
+@include($template, ['template', $template])
+```
+```blade
+// Located in /templates/home.blade.php
+@php ($template = on($template))
+{{ $template->text('title') }}
+```
+
+## Confetti Schema
+:warning: Todo
+```json
+[
+    {
+        "parent_key": "section.feature",
+        "key": "section.feature.logo",
+        "type": "select",
+        "decorations": [
+            {
+                "type": "byDirectory",
+                "data": {
+                    "options": [
+                    {
+                        "key": "logos.big_logo.svg",
+                        "label": "Big logo"
+                    },
+                    {
+                        "key": "logos.small_logo.svg",
+                        "label": "Small logo"
+                    }
+                    ]
+                }
+            }
+        ]
+    }
+]
+```
+
+## Example by other section
+
+![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
+
+Here we assume that there is another section where movies have been added with a number of stars. We only want to be
+able to select films with more than 2 stars here.
+
+```php
+$employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 2)
+```
+
+## Confetti Schema
+
+```json
+
+{
+    "type": "rest_v1",
+    "data": {
+        "endpoint": "https://api.movie-lovers.com/sections/structure/components?key_prefix=section.movies&where=stars>2"
+    }
+}
+
+```
+
+You can get all movies from an endpoint. In that endpoint it will also become clear which data you should show.
