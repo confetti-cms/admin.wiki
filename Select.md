@@ -148,6 +148,8 @@ $feature->select('logo')->byDirectory('/logos')
 
 ## Example by directory with variables (template)
 
+> GET /structure/components?key_prefix=section.pages.page#
+
 ```php
 $template = $page->select('template')->byDirectory('/templates')
 @include($template, ['template', $template])
@@ -163,8 +165,8 @@ $template = $page->select('template')->byDirectory('/templates')
 ```json
 [
     {
-        "parent_key": "section.feature",
-        "key": "section.feature.logo",
+        "parent_key": "section.pages.page#",
+        "key": "section.pages.page#.template-",
         "type": "select",
         "decorations": [
             {
