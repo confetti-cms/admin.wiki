@@ -1,5 +1,4 @@
 ## Example
-⚠️  For now, we are not implementing pagination yet
 
 ```blade
 {{-- index.blade.php --}}
