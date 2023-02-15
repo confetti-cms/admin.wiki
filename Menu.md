@@ -52,7 +52,7 @@
 
 > GET /decorations?type=menu_left
 
-🚧 backend
+🚧 Reindert; add component_key
 
 ```json
 [
