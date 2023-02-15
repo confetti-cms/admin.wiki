@@ -13,65 +13,65 @@ $feature->select('shape')->options(['cycle','square'])
 
 ```json
 [
-  {
+{
     "parent_key": "intro",
     "key": "section.intro.shape",
     "type": "select",
     "decorations": [
-      {
+    {
         "type": "label",
         "data": {
-          "value": "Shape"
+            "value": "Shape"
         }
-      },
-      {
+    },
+    {
         "type": "default",
         "data": {
-          "value": "cycle"
+            "value": "cycle"
         }
-      },
-      {
+    },
+    {
         "type": "help",
         "data": {
-          "value": "Type here the title intro title"
+            "value": "Type here the title intro title"
         }
-      },
-      {
+    },
+    {
         "type": "prefix",
         "data": {
-          "image_url": "https://confetti-cms.com/assets/icon_shape.png"
+            "image_url": "https://confetti-cms.com/assets/icon_shape.png"
         }
-      },
-      {
+    },
+    {
         "type": "suffix",
         "data": {
-          "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
+            "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
         }
-      },
-      {
+    },
+    {
         "type": "options",
         "data": {
-          "options": [
+            "options": [
             {
-              "key": "cycle",
-              "label": "Cycle"
+                "key": "cycle",
+                "label": "Cycle"
             },
             {
-              "key": "square",
-              "label": "Square"
+                "key": "square",
+                "label": "Square"
             }
-          ]
+            ]
         }
-      }
+    }
     ],
     "source": {
-      "directory": "views",
-      "file": "home.blade.php",
-      "line": 43,
-      "from": 27,
-      "to": 34
+        "directory": "views",
+        "file": "home.blade.php",
+        "line": 43,
+        "from": 27,
+        "to": 34
     }
-  }
+}
 ]
 ```
 
@@ -85,28 +85,28 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
 ```json
 [
-  {
+{
     "parent_key": "intro",
     "key": "section.intro.shape",
     "type": "select",
     "decorations": [
-      {
+    {
         "type": "options",
         "data": {
-          "options": [
+            "options": [
             {
-              "key": "shape1",
-              "label": "Cycle"
+                "key": "shape1",
+                "label": "Cycle"
             },
             {
-              "key": "shape2",
-              "label": "Square"
+                "key": "shape2",
+                "label": "Square"
             }
-          ]
+            ]
         }
-      }
+    }
     ]
-  }
+}
 ]
 
 ```
@@ -121,68 +121,69 @@ $feature->select('logo')->byDirectory('/logos')
 
 ```json
 [
-  {
+{
     "parent_key": "section.feature",
     "key": "section.feature.logo",
     "type": "select",
     "decorations": [
-      {
+    {
         "type": "byDirectory",
         "data": {
-          "options": [
+            "options": [
             {
-              "key": "logos.big_logo.svg",
-              "label": "Big logo"
+                "key": "logos.big_logo.svg",
+                "label": "Big logo"
             },
             {
-              "key": "logos.small_logo.svg",
-              "label": "Small logo"
+                "key": "logos.small_logo.svg",
+                "label": "Small logo"
             }
-          ]
+            ]
         }
-      }
+    }
     ]
-  }
+}
 ]
 ```
 
 ## Example by directory with variables (template)
 
 ```php
-$feature->select('template')->byDirectory('/templates')
+$template = $page->select('template')->byDirectory('/templates')
+@include($template, ['template', $template])
 ```
 ```blade
 // Located in /templates/home.blade.php
-@php ($template = extends($page))
-{{ $template->text('text') }}
+@php ($template = on($template))
+{{ $template->text('title') }}
 ```
 
 ## Confetti Schema
 :warning: Todo
 ```json
 [
-  {
-    "parent_key": "section.feature",
-    "key": "section.feature.logo",
-    "type": "select",
-    "decorations": [
-      {
-        "type": "byDirectory",
-        "data": {
-          "options": [
+    {
+        "parent_key": "section.feature",
+        "key": "section.feature.logo",
+        "type": "select",
+        "decorations": [
             {
-              "key": "logos.big_logo.svg",
-              "label": "Big logo"
-            },
-            {
-              "key": "logos.small_logo.svg",
-              "label": "Small logo"
+                "type": "byDirectory",
+                "data": {
+                    "options": [
+                    {
+                        "key": "logos.big_logo.svg",
+                        "label": "Big logo"
+                    },
+                    {
+                        "key": "logos.small_logo.svg",
+                        "label": "Small logo"
+                    }
+                    ]
+                }
             }
-          ]
-        }
-      }
-    ]
-  }
+        ]
+    }
 ]
 ```
 
@@ -202,10 +203,10 @@ $employer->select('favorite_movie')->fromSection('movies')->where('stars', '>', 
 ```json
 
 {
-  "type": "rest_v1",
-  "data": {
-    "endpoint": "https://api.movie-lovers.com/sections/structure/components?key_prefix=section.movies&where=stars>2"
-  }
+    "type": "rest_v1",
+    "data": {
+        "endpoint": "https://api.movie-lovers.com/sections/structure/components?key_prefix=section.movies&where=stars>2"
+    }
 }
 
 ```
