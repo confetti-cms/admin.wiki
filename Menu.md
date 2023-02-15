@@ -51,7 +51,7 @@
 ## Confetti Schema
 
 > GET /decorations?type=menu_left
-
+🚧 backend
 ```json
 [
   {
