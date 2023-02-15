@@ -62,7 +62,7 @@
     "data": {
       "target": "self",
       "label": "Pages",
-      "url": "https://admin.confetti-cms.com/page"
+      "url": "page"
     }
   },
   {
@@ -71,7 +71,7 @@
     "data": {
       "target": "self",
       "label": "Banner",
-      "url": "https://admin.confetti-cms.com/banner"
+      "url": "banner"
     }
   },
   {
@@ -80,7 +80,7 @@
     "data": {
       "target": "self",
       "label": "Footer",
-      "url": "https://admin.confetti-cms.com/footer"
+      "url": "footer"
     }
   }
 ]
