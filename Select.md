@@ -150,7 +150,12 @@ $template = $page->select('template')->byDirectory('/templates')
 ```blade
 // Located in /templates/home.blade.php
 @php ($template = on($template)->label('Homepage'))
-{{ $template->text('title') }}
+{{ $template->text('intro') }}
+```
+```blade
+// Located in /templates/contact.blade.php
+@php ($template = on($template)->label('Contact'))
+{{ $template->text('phone') }}
 ```
 
 ## Confetti Schema
@@ -171,7 +176,7 @@ $template = $page->select('template')->byDirectory('/templates')
     },
     {
         "parent_key": "section.pages.page#template",
-        "key": "section.pages.page#template.description",
+        "key": "section.pages.page#template.intro",
         "type": "text",
         "decorations": [
             {
@@ -197,6 +202,40 @@ $template = $page->select('template')->byDirectory('/templates')
     }
 ]
 ```
+
+To get all the options (for select), you need to call `GET /structure/component?key=/object/templates`. Response:
+```json
+[
+    {
+        "parent_key": "/object/templates",
+        "key": "/object/templates/home.blade.php",
+        "type": "object",
+        "decorations": [
+            {
+                "type": "label",
+                "data": {
+                    "value": "Homepage"
+                }
+            }
+        ]
+    },
+    {
+        "parent_key": "/object/templates",
+        "key": "/object/templates/contact.blade.php",
+        "type": "object",
+        "decorations": [
+            {
+                "type": "label",
+                "data": {
+                    "value": "Contact"
+                }
+            }
+        ]
+    }
+]
+```
+
+### Content
 
 > GET /content?key_prefix=section.pages.page#e31dccee-5f38-4a94-bec0-d5e35568214b
 
