@@ -123,7 +123,7 @@ $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
 
 ## Get exact content of key
 
-> GET /contents?key_path=section.intro.title
+> GET /contents?key=section.intro.title
 > to get all values from intro without nested values like multiple or groups
 
 ```json
