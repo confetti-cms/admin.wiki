@@ -21,6 +21,11 @@
     @include('errors.404')
 @endif
 ```
+🚧 Todo
+```blade
+{{-- views/templates/home.blade.php --}}
+
+```
 
 ## Confetti Schema
 
