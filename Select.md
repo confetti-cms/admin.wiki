@@ -159,13 +159,39 @@ $template = $page->select('template')->byDirectory('/templates')
 [
     {
         "parent_key": "section.pages.page#",
-        "key": "section.pages.page#",
+        "key": "section.pages.page#template",
         "type": "select",
         "decorations": [
             {
                 "type": "byDirectory",
                 "data": {
-                    "target": "/object/icons"
+                    "target": "/object/templates"
+                }
+            }
+        ]
+    },
+    {
+        "parent_key": "section.pages.page#template",
+        "key": "section.pages.page#template.description",
+        "type": "text",
+        "decorations": [
+            {
+                "type": "condition",
+                "data": {
+                    "if": "$section.pages.page#template === /object/templates/home.blade.php"
+                }
+            }
+        ]
+    },
+    {
+        "parent_key": "section.pages.page#template",
+        "key": "section.pages.page#template.phone",
+        "type": "text",
+        "decorations": [
+            {
+                "type": "condition",
+                "data": {
+                    "if": "$section.pages.page#template === /object/templates/contact.blade.php"
                 }
             }
         ]
