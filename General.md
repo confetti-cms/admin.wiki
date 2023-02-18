@@ -7,7 +7,7 @@ All possible keys in an object will always be present. In an array, you do not g
 [
   {
     "parent_key": "object",
-    "key": "object.views.home.blade.php",
+    "key": "object/views/home.blade.php",
     "type": "object",
     "decorations": [
       {
@@ -27,7 +27,7 @@ All possible keys in an object will always be present. In an array, you do not g
   },
   {
     "parent_key": "section",
-    "key": "section.pages",
+    "key": "section/pages",
     "type": "section",
     "decorations": [
       {
@@ -47,7 +47,7 @@ All possible keys in an object will always be present. In an array, you do not g
   },
   {
     "parent_key": "pages",
-    "key": "section.pages.intro",
+    "key": "section/pages/intro",
     "type": "group",
     "decorations": [
       {
@@ -67,7 +67,7 @@ All possible keys in an object will always be present. In an array, you do not g
   },
   {
     "parent_key": "pages.intro",
-    "key": "section.pages.intro.shape",
+    "key": "section/pages/intro/shape",
     "type": "select",
     "decorations": [
       {
@@ -99,8 +99,6 @@ All possible keys in an object will always be present. In an array, you do not g
     }
   }
 ]
-
-
 ```
 
 ## Key prefix
