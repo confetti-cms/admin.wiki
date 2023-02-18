@@ -121,28 +121,22 @@ $feature->select('logo')->byDirectory('/logos')
 
 ```json
 [
-{
-    "parent_key": "section.feature",
-    "key": "section.feature.logo",
-    "type": "select",
-    "decorations": [
     {
-        "type": "byDirectory",
-        "data": {
-            "options": [
+        "parent_key": "section.feature",
+        "key": "section.feature.logo",
+        "type": "select",
+        "decorations": [
             {
-                "key": "logos.big_logo.svg",
-                "label": "Big logo"
-            },
-            {
-                "key": "logos.small_logo.svg",
-                "label": "Small logo"
+                "type": "byDirectory",
+                "data": {
+                    "objects": [
+                        "/object/icons/facebook.svg",
+                        "/object/icons/instagram.svg"
+                    ]
+                }
             }
-            ]
-        }
+        ]
     }
-    ]
-}
 ]
 ```
 
