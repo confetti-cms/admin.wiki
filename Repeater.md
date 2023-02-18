@@ -18,7 +18,7 @@ Component keys are there to receive the input fields and the content keys to sto
 
 ## Example
 
-```php
+```html
 @section('footer')
     @php($footer = section('footer')->label('Footer'))
     <footer>
