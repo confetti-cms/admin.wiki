@@ -18,7 +18,7 @@ Component keys are there to receive the input fields and the content keys to sto
 
 ## Example
 
-```php
+```blade
 @section('footer')
     @php($footer = section('footer')->label('Footer'))
     <footer>
@@ -32,7 +32,6 @@ Component keys are there to receive the input fields and the content keys to sto
         </div>
     </footer>
 @endsection
-
 ```
 
 ## Confetti Schema
