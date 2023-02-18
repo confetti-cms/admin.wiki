@@ -29,7 +29,7 @@
 
 ## Confetti Schema
 
-> GET /components?key_path=section.pages
+> GET /components?key_path=section/pages
 
 By type menu_left you can know which menu item you have selected. Other than that you don't need it here.
 `self` is a normal link
@@ -39,15 +39,16 @@ By type menu_left you can know which menu item you have selected. Other than tha
 [
   {
     "parent_key": "",
-    "key": "section.pages",
+    "key": "section/pages",
     "type": "section",
     "decorations": [
       {
         "type": "menu_left",
+        "component_key": "section/pages",
         "data": {
           "method": "direct",
           "label": "Pages",
-          "url": "pages"
+          "url": "section/pages"
         }
       },
       {
@@ -67,11 +68,12 @@ By type menu_left you can know which menu item you have selected. Other than tha
   },
   {
     "parent_key": "pages",
-    "key": "section.pages.add_page",
+    "key": "section/pages/add_page",
     "type": "button",
     "decorations": [
       {
-        "type": "label",
+      "type": "label",
+      "component_key": "section/pages/add_page",
         "data": {
           "value": "Add pages"
         }
@@ -80,7 +82,7 @@ By type menu_left you can know which menu item you have selected. Other than tha
         "type": "url",
         "data": {
           "target": "self",
-          "value": "pages.page#"
+          "value": "section/pages/page~"
         }
       }
     ],
@@ -94,36 +96,37 @@ By type menu_left you can know which menu item you have selected. Other than tha
   },
   {
     "parent_key": "pages",
-    "key": "section.pages.page#",
+    "key": "section/pages/page~",
     "type": "list",
     "decorations": [
       {
-        "type": "columns",
+      "type": "columns",
+      "component_key": "section/pages/page~",
         "data": {
           "columns": [
             {
               "label": "Active",
-              "key": "pages.page#.active"
+              "key": "section/pages/page~/active"
             },
             {
               "label": "Title",
-              "key": "pages.page#.title"
+              "key": "section/pages/page~/title"
             },
             {
               "label": "Slug",
-              "key": "pages.page#.slug"
+              "key": "section/pages/page~/slug"
             }
           ],
           "actions": [
             {
               "type": "delete",
               "target": "remove",
-              "url": "pages.page#"
+              "url": "section/pages/page~"
             },
             {
               "type": "edit",
               "target": "self",
-              "url": "pages.page#"
+              "url": "section/pages/page~"
             }
           ]
         }
@@ -138,8 +141,9 @@ By type menu_left you can know which menu item you have selected. Other than tha
     }
   },
   {
-    "parent_key": "pages.page#",
-    "key": "pages.page#.description",
+    "parent_key": "pages/page~",
+    "key": "pages/page~/description",
+    "component_key": "pages/page~/description",
     "type": "text",
     "decorations": [
       {
