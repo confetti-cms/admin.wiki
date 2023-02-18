@@ -26,7 +26,7 @@ Component keys are there to receive the input fields and the content keys to sto
             <h3>{{ $column->text('title') }}</h3>
             @foreach($footer->list('socials')->min(2)->max(7) as $button)
                 <a href="{{ $button->url('url') }}">
-                    <img src="{{ $button->image('icon') }}">
+                    <img src="{{ $button->image('icon')->byDirectory('/icons') }}">
                 </a>
             @endforeach
         </div>
@@ -137,7 +137,10 @@ Component keys are there to receive the input fields and the content keys to sto
             {
                 "type": "directory",
                 "data": {
-                    "value": "/object/images"
+                    "objects": [
+                        "/object/icons/facebook.svg",
+                        "/object/icons/instagram.svg"
+                    ]
                 }
             }
         ],
@@ -167,9 +170,9 @@ Component keys are there to receive the input fields and the content keys to sto
             "value": "https://facebook.com/bart-is-cool"
         },
         {
-            "key": "section.footer.socials#e31dccee-5f38-4a94-bec0-d5e35568214b.image",
+            "key": "section.footer.socials#e31dccee-5f38-4a94-bec0-d5e35568214b.icon",
             "component_key": "section.footer.socials#.icon",
-            "value": "/object/images/icons/facebook.svg"
+            "value": "/object/icons/facebook.svg"
         },
         {
             "key": "section.footer.socials#665627a8-10bd-4fce-be1c-13dc2dc671fd.url",
@@ -177,9 +180,9 @@ Component keys are there to receive the input fields and the content keys to sto
             "value": "https://instagram.com/bart-is-cool"
         },
         {
-            "key": "section.footer.socials#665627a8-10bd-4fce-be1c-13dc2dc671fd.image",
+            "key": "section.footer.socials#665627a8-10bd-4fce-be1c-13dc2dc671fd.icon",
             "component_key": "section.footer.socials#.icon",
-            "value": "/object/images/icons/instagram.svg"
+            "value": "/object/icons/instagram.svg"
         }
     ]
 }
