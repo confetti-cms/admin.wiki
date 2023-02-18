@@ -260,7 +260,7 @@ To get all the options (for select), you need to call `GET /structure/component?
 
 ## Example by other section
 
-### 💩 Not for mvp
+💩 **Not for mvp**
 
 ![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
 
