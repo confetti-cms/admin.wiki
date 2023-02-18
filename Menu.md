@@ -58,29 +58,29 @@
 [
   {
     "type": "menu_left",
-    "component_key": "section.page",
+    "component_key": "section/page",
     "data": {
       "target": "self",
       "label": "Pages",
-      "url": "page"
+      "url": "/section/page"
     }
   },
   {
     "type": "menu_left",
-    "component_key": "section.banner",
+    "component_key": "section/banner",
     "data": {
       "target": "self",
       "label": "Banner",
-      "url": "banner"
+      "url": "/section/banner"
     }
   },
   {
     "type": "menu_left",
-    "component_key": "section.footer",
+    "component_key": "section/footer",
     "data": {
       "target": "self",
       "label": "Footer",
-      "url": "footer"
+      "url": "/section/footer"
     }
   }
 ]
