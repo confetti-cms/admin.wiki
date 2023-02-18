@@ -154,7 +154,6 @@ $template = $page->select('template')->byDirectory('/templates')
 ```
 
 ## Confetti Schema
-:warning: Todo
 ```json
 [
     {
