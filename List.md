@@ -185,11 +185,6 @@ Component keys are there to receive the input fields and the content keys to sto
             "key": "section.footer.socials#665627a8-10bd-4fce-be1c-13dc2dc671fd.image",
             "component_key": "section.footer.socials#.icon",
             "value": "/object/images/icons/instagram.svg"
-        },
-        {
-            "key": "section.footer.socials#665627a8-10bd-4fce-be1c-13dc2dc671fd.image",
-            "component_key": "section.footer.socials#.icon.title",
-            "value": "Instagram"
         }
     ]
 }
