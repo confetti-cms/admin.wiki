@@ -13,65 +13,65 @@ $feature->select('shape')->options(['cycle','square'])
 
 ```json
 [
-{
-    "parent_key": "intro",
-    "key": "section.intro.shape",
-    "type": "select",
-    "decorations": [
     {
-        "type": "label",
-        "data": {
-            "value": "Shape"
-        }
-    },
-    {
-        "type": "default",
-        "data": {
-            "value": "cycle"
-        }
-    },
-    {
-        "type": "help",
-        "data": {
-            "value": "Type here the title intro title"
-        }
-    },
-    {
-        "type": "prefix",
-        "data": {
-            "image_url": "https://confetti-cms.com/assets/icon_shape.png"
-        }
-    },
-    {
-        "type": "suffix",
-        "data": {
-            "image_url": "https://confetti-cms.com/assets/icon_shape_suffix.png"
-        }
-    },
-    {
-        "type": "options",
-        "data": {
-            "options": [
-            {
-                "key": "cycle",
-                "label": "Cycle"
-            },
-            {
-                "key": "square",
-                "label": "Square"
+        "parent_key": "section/intro",
+        "key": "section/intro/shape",
+        "type": "select",
+        "decorations": [
+        {
+            "type": "label",
+            "data": {
+                "value": "Shape"
             }
-            ]
+        },
+        {
+            "type": "default",
+            "data": {
+                "value": "cycle"
+            }
+        },
+        {
+            "type": "help",
+            "data": {
+                "value": "Type here the title intro title"
+            }
+        },
+        {
+            "type": "prefix_object",
+            "data": {
+                "image_url": "object/assets/icon_shape.png"
+            }
+        },
+        {
+            "type": "suffix",
+            "data": {
+                "image_url": "object/assets/icon_shape_suffix.png"
+            }
+        },
+        {
+            "type": "options",
+            "data": {
+                "options": [
+                {
+                    "key": "cycle",
+                    "label": "Cycle"
+                },
+                {
+                    "key": "square",
+                    "label": "Square"
+                }
+                ]
+            }
+        }
+        ],
+        "source": {
+            "directory": "views",
+            "file": "home.blade.php",
+            "line": 43,
+            "from": 27,
+            "to": 34
         }
     }
-    ],
-    "source": {
-        "directory": "views",
-        "file": "home.blade.php",
-        "line": 43,
-        "from": 27,
-        "to": 34
-    }
-}
 ]
 ```
 
@@ -85,28 +85,28 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
 ```json
 [
-{
-    "parent_key": "intro",
-    "key": "section.intro.shape",
-    "type": "select",
-    "decorations": [
     {
-        "type": "options",
-        "data": {
-            "options": [
-            {
-                "key": "shape1",
-                "label": "Cycle"
-            },
-            {
-                "key": "shape2",
-                "label": "Square"
+        "parent_key": "section/intro",
+        "key": "section/intro/shape",
+        "type": "select",
+        "decorations": [
+        {
+            "type": "options",
+            "data": {
+                "options": [
+                    {
+                        "key": "shape1",
+                        "label": "Cycle"
+                    },
+                    {
+                        "key": "shape2",
+                        "label": "Square"
+                    }
+                ]
             }
-            ]
         }
+        ]
     }
-    ]
-}
 ]
 
 ```
@@ -122,8 +122,8 @@ $feature->select('logo')->byDirectory('/logos')
 ```json
 [
     {
-        "parent_key": "section.feature",
-        "key": "section.feature.logo",
+        "parent_key": "section/feature",
+        "key": "section/feature/logo",
         "type": "select",
         "decorations": [
             {
@@ -139,7 +139,7 @@ $feature->select('logo')->byDirectory('/logos')
 
 ## Example by directory with variables (template)
 
-> GET /structure/components?key_prefix=section.pages.page#
+> GET /structure/components?key_prefix=section/pages/page~
 
 ```php
 $pages = section('pages')
@@ -162,8 +162,8 @@ $template = $page->select('template')->byDirectory('/templates')
 ```json
 [
     {
-        "parent_key": "section.pages.page#",
-        "key": "section.pages.page#template",
+        "parent_key": "section/pages/page#",
+        "key": "section/pages/page~template",
         "type": "select",
         "decorations": [
             {
@@ -175,27 +175,27 @@ $template = $page->select('template')->byDirectory('/templates')
         ]
     },
     {
-        "parent_key": "section.pages.page#template",
-        "key": "section.pages.page#template.intro",
+        "parent_key": "section/pages/page~template",
+        "key": "section/pages/page~template/intro",
         "type": "text",
         "decorations": [
             {
                 "type": "condition",
                 "data": {
-                    "if": "$section.pages.page#template === /object/templates/home.blade.php"
+                    "if": "$section/pages/page~template === /object/templates/home.blade.php"
                 }
             }
         ]
     },
     {
-        "parent_key": "section.pages.page#template",
-        "key": "section.pages.page#template.phone",
+        "parent_key": "section/pages/page~template",
+        "key": "section/pages/page~template.phone",
         "type": "text",
         "decorations": [
             {
                 "type": "condition",
                 "data": {
-                    "if": "$section.pages.page#template === /object/templates/contact.blade.php"
+                    "if": "$section/pages/page~template === /object/templates/contact.blade.php"
                 }
             }
         ]
@@ -237,19 +237,19 @@ To get all the options (for select), you need to call `GET /structure/component?
 
 ### Content
 
-> GET /content?key_prefix=section.pages.page#e31dccee-5f38-4a94-bec0-d5e35568214b
+> GET /content?key_prefix=section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b
 
 ```json
 {
     "data": [
         {
-            "key": "section.pages.page#e31dccee-5f38-4a94-bec0-d5e35568214b.template",
-            "component_key": "section.pages.page#template",
+            "key": "section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template",
+            "component_key": "section/pages/page~template",
             "value": "/object/templates/contact.blade.php"
         },
         {
-            "key": "section.pages.page#e31dccee-5f38-4a94-bec0-d5e35568214b.template.phone",
-            "component_key": "section.pages.page#template.phone",
+            "key": "section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/phone",
+            "component_key": "section/pages/page~template/phone",
             "value": "06-47465837"
         }
     ]
