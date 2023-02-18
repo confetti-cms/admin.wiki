@@ -10,8 +10,6 @@ $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
 ## Confetti Schema
 ```json
 [
-  ...
-
   {
     "parent_key": "intro",
     "key": "section.intro.title",
@@ -86,4 +84,55 @@ $intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
   }
 ]
 
+```
+
+## Save content
+
+> PATCH /contents
+
+```json
+{
+    "data": [
+        {
+            "key": "section.intro.title",
+            "value": "Intro Title"
+        }
+    ]
+}
+```
+
+## Fetch all content of intro
+
+> GET /contents?key_path=section.intro
+> to get all values from intro and deeper
+
+```json
+{
+    "data": [
+        {
+            "key": "section.intro.title",
+            "value": "Intro Title"
+        },
+        {
+            "key": "section.intro.group1.other_key",
+            "value": "Other value"
+        }
+    ]
+}
+```
+
+## Fetch one level content deep
+
+> GET /contents?key_path=section.intro.*
+> to get all values from intro without nested values like multiple or groups
+
+```json
+{
+    "data": [
+        {
+            "key": "section.intro.title",
+            "value": "Intro Title"
+        }
+    ]
+}
 ```
