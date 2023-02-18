@@ -132,12 +132,12 @@ Component keys are there to receive the input fields and the content keys to sto
     {
         "parent_key": "footer.socials#",
         "key": "section.footer.socials#.icon",
-        "type": "image",
+        "type": "byDirectory",
         "decorations": [
             {
-                "type": "label",
+                "type": "directory",
                 "data": {
-                    "value": "Icon"
+                    "value": "/object/images"
                 }
             }
         ],
