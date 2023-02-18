@@ -166,7 +166,7 @@ $template = $page->select('template')->byDirectory('/templates')
 [
     {
         "parent_key": "section.pages.page#",
-        "key": "section.pages.page#.template-",
+        "key": "section.pages.page#",
         "type": "select",
         "decorations": [
             {
