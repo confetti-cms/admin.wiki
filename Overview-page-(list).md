@@ -1,5 +1,3 @@
-🚧 get content data
-
 ## Example
 
 ```blade
