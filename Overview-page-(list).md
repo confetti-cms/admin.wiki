@@ -24,7 +24,8 @@
 🚧 Todo
 ```blade
 {{-- views/templates/home.blade.php --}}
-
+@php ($template = on($page))
+<p>{{ template->text('description') }}</p>
 ```
 
 ## Confetti Schema
