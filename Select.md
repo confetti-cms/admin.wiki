@@ -198,9 +198,30 @@ $template = $page->select('template')->byDirectory('/templates')
 ]
 ```
 
+> GET /content?key_prefix=section.pages.page#e31dccee-5f38-4a94-bec0-d5e35568214b
+
+```json
+{
+    "data": [
+        {
+            "key": "section.pages.page#e31dccee-5f38-4a94-bec0-d5e35568214b.template",
+            "component_key": "section.pages.page#template",
+            "value": "/object/templates/contact.blade.php"
+        },
+        {
+            "key": "section.pages.page#e31dccee-5f38-4a94-bec0-d5e35568214b.template.phone",
+            "component_key": "section.pages.page#template.phone",
+            "value": "06-47465837"
+        }
+    ]
+}
+```
+
+
+
 ## Example by other section
 
-💩 Not for mvp
+### 💩 Not for mvp
 
 ![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
 
