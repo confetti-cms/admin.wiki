@@ -129,10 +129,7 @@ $feature->select('logo')->byDirectory('/logos')
             {
                 "type": "byDirectory",
                 "data": {
-                    "objects": [
-                        "/object/icons/facebook.svg",
-                        "/object/icons/instagram.svg"
-                    ]
+                    "target": "/object/icons"
                 }
             }
         ]
@@ -145,6 +142,8 @@ $feature->select('logo')->byDirectory('/logos')
 > GET /structure/components?key_prefix=section.pages.page#
 
 ```php
+$pages = section('pages')
+$page = $page->list('page')->first()
 $template = $page->select('template')->byDirectory('/templates')
 @include($template, ['template', $template])
 ```
@@ -166,16 +165,7 @@ $template = $page->select('template')->byDirectory('/templates')
             {
                 "type": "byDirectory",
                 "data": {
-                    "options": [
-                    {
-                        "key": ".home",
-                        "label": "Homepage"
-                    },
-                    {
-                        "key": ".contact",
-                        "label": "Contact"
-                    }
-                    ]
+                    "target": "/object/icons"
                 }
             }
         ]
@@ -184,6 +174,8 @@ $template = $page->select('template')->byDirectory('/templates')
 ```
 
 ## Example by other section
+
+🚧 backend
 
 ![image](https://user-images.githubusercontent.com/16726304/202302233-3403f6b0-02d7-4f7b-bac2-cc38befee871.png)
 
