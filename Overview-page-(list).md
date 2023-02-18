@@ -137,6 +137,26 @@ By type menu_left you can know which menu item you have selected. Other than tha
       "from": 0,
       "to": 0
     }
+  },
+  {
+    "parent_key": "pages.page#",
+    "key": "pages.page#.description",
+    "type": "text",
+    "decorations": [
+      {
+        "type": "label",
+        "data": {
+          "value": "Description"
+        }
+      }
+    ],
+    "source": {
+      "directory": "/views/templates",
+      "file": "home.blade.php",
+      "line": 1,
+      "from": 1,
+      "to": 34
+    }
   }
 ]
 ```
