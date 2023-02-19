@@ -58,7 +58,7 @@
 [
   {
     "type": "menu_left",
-    "component_key": "section/page",
+    "component_key": "/section/page",
     "data": {
       "target": "self",
       "label": "Pages",
@@ -67,7 +67,7 @@
   },
   {
     "type": "menu_left",
-    "component_key": "section/banner",
+    "component_key": "/section/banner",
     "data": {
       "target": "self",
       "label": "Banner",
@@ -76,7 +76,7 @@
   },
   {
     "type": "menu_left",
-    "component_key": "section/footer",
+    "component_key": "/section/footer",
     "data": {
       "target": "self",
       "label": "Footer",
@@ -84,4 +84,4 @@
     }
   }
 ]
-```
+  ```
