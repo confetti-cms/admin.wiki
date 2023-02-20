@@ -1,5 +1,4 @@
-Welcome to the admin wiki!
-All admin pages will consist of 1 section. You will receive an array with components per section. The first component will consist of type `section`. This array is completed by other components.
+The most admin pages will consist of 1 section. You will receive an array with components per section. The first component will consist of type `section`. This array is completed by other components.
 
 All possible keys in an object will always be present. In an array, you do not get back the objects that are not defined. For example, the object with type `help` will not be present if it is not defined.
 
