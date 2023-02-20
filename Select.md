@@ -111,9 +111,9 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
 ```
 
-## Using /-
+## Using key pointers /-
 
-`/-` means; the key after this will refer to an another component. This can be a object/file. In this case they are files from directory /logos. You can found the original key in de decoration of the object component.
+Key pointer `/-` means; the key after this will refer to another component. This can be an object/file. In this case, they are files from directory `/logos`. You can find the original key in the decoration of the object component.
 
 ## Example by directory
 
