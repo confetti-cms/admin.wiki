@@ -9,7 +9,7 @@ https://formkit.com/inputs/select
 $feature->select('shape')->options(['cycle','square'])
 ```
 
-## Confetti Schema
+### Confetti Schema
 
 ```json
 [
@@ -81,7 +81,7 @@ $feature->select('shape')->options(['cycle','square'])
 $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 ```
 
-## Confetti Schema
+### Confetti Schema
 
 ```json
 [
@@ -117,7 +117,7 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 $feature->select('logo')->byDirectory('/logos')
 ```
 
-## Confetti Schema
+### Confetti Schema
 
 ```json
 [
@@ -160,7 +160,7 @@ $template = $page->select('template')->byDirectory('/templates')
 {{ $template->text('phone') }}
 ```
 
-## Confetti Schema
+### Confetti Schema
 
 ```json
 [
@@ -273,7 +273,7 @@ able to select films with more than 2 stars here.
 $employer->select('favorite_movie')->byContent('/section/movies')->where('stars', '>', 2)
 ```
 
-## Confetti Schema
+### Confetti Schema
 
 ```json
 
