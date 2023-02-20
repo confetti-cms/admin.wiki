@@ -6,7 +6,7 @@ https://formkit.com/inputs/text
 ## Example
 
 ```php
-$intro->text('title')->min(10)->max(100)->prefixImage('icon_title.png')
+$intro->text('title')->min(10)->max(100)->prefixImage('/icons/h1.svg')
 ```
 
 ## Confetti Schema
