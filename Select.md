@@ -111,10 +111,14 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
 ```
 
+## Using /-/
+
+`/-/` means it refers to another component. This can be a object/file. In this case they are files from directory /logos. You can found the original key in de decoration of the object component.
+
 ## Example by directory
 
 ```php
-$feature->select('logo')->byDirectory('/logos')
+$feature->select('logo')->byDirectory('/image')
 ```
 
 ### Confetti Schema
@@ -129,7 +133,26 @@ $feature->select('logo')->byDirectory('/logos')
       {
         "type": "byDirectory",
         "data": {
-          "target": "/object/icons"
+          "target": "/object/image"
+        }
+      }
+    ]
+  },
+  {
+    "parent_key": "/section/feature/logo",
+    "key": "/section/feature/logo/-/logo.png",
+    "type": "select",
+    "decorations": [
+      {
+        "type": "label",
+        "data": {
+          "target": "company_logo.png"
+        }
+      },
+      {
+        "type": "original_key",
+        "data": {
+          "key": "/object/image/company_logo.png"
         }
       }
     ]
@@ -179,7 +202,7 @@ $template = $page->select('template')->byDirectory('/templates')
   },
   {
     "parent_key": "/section/pages/page~template",
-    "key": "/section/pages/page~template/intro",
+    "key": "/section/pages/page~template/-/intro",
     "type": "text",
     "decorations": [
       {
@@ -192,7 +215,7 @@ $template = $page->select('template')->byDirectory('/templates')
   },
   {
     "parent_key": "/section/pages/page~template",
-    "key": "/section/pages/page~template.phone",
+    "key": "/section/pages/page~template/-/phone",
     "type": "text",
     "decorations": [
       {
@@ -206,7 +229,7 @@ $template = $page->select('template')->byDirectory('/templates')
 ]
 ```
 
-To get all the options (for select), you need to call `GET /structure/component?key=/object/templates`. Response:
+To get all the options (tho show the options in select dropdown), you need to call `GET /structure/component?parent_key=/object/templates`. Response:
 
 ```json
 [
@@ -253,7 +276,7 @@ To get all the options (for select), you need to call `GET /structure/component?
     },
     {
       "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/phone",
-      "component_key": "/section/pages/page~template/phone",
+      "component_key": "/section/pages/page~template/-/phone",
       "value": "06-47465837"
     }
   ]
