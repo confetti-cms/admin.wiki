@@ -26,7 +26,7 @@ Component keys are there to receive the input fields and the content keys to sto
         <h3>{{ $column->text('title') }}</h3>
         @foreach($footer->list('socials')->min(2)->max(7) as $button)
         <a href="{{ $button->url('url') }}">
-            <img src="{{ $button->image('icon')->byDirectory('/icons') }}">
+            <img src="{{ $button->image('icon') }}">
         </a>
         @endforeach
     </div>
@@ -168,7 +168,7 @@ Component keys are there to receive the input fields and the content keys to sto
         },
         {
             "key": "/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/icon",
-            "component_key": "/section/footer/socials~/icon",
+            "component_key": "/section/footer/socials~/-/icon",
             "value": "/object/icons/facebook.svg"
         },
         {
