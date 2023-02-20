@@ -62,7 +62,7 @@ $intro->text('title')->min(10)->max(100)->prefixImage('/icons/h1.svg')
       },
       {
         "type": "prefix",
-        "image_url": "https://confetti-cms.com/assets/icon_title.png"
+        "image_url": "/object/icons/h1.svg"
       }
     ],
     "source": {
