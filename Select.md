@@ -111,9 +111,9 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
 ```
 
-## Using /-/
+## Using /-
 
-`/-/` means it refers to another component. This can be a object/file. In this case they are files from directory /logos. You can found the original key in de decoration of the object component.
+`/-` means; the key after this will refer to an another component. This can be a object/file. In this case they are files from directory /logos. You can found the original key in de decoration of the object component.
 
 ## Example by directory
 
@@ -127,7 +127,7 @@ $feature->select('logo')->byDirectory('/image')
 [
   {
     "parent_key": "/section/feature",
-    "key": "/section/feature/logo",
+    "key": "/section/feature/logo/-",
     "type": "select",
     "decorations": [
       {
@@ -139,7 +139,7 @@ $feature->select('logo')->byDirectory('/image')
     ]
   },
   {
-    "parent_key": "/section/feature/logo",
+    "parent_key": "/section/feature/logo/-",
     "key": "/section/feature/logo/-/logo.png",
     "type": "select",
     "decorations": [
@@ -188,8 +188,8 @@ $template = $page->select('template')->byDirectory('/templates')
 ```json
 [
   {
-    "parent_key": "/section/pages/page#",
-    "key": "/section/pages/page~template",
+    "parent_key": "/section/pages/page~",
+    "key": "/section/pages/page~template/-",
     "type": "select",
     "decorations": [
       {
@@ -201,27 +201,27 @@ $template = $page->select('template')->byDirectory('/templates')
     ]
   },
   {
-    "parent_key": "/section/pages/page~template",
+    "parent_key": "/section/pages/page~template/-",
     "key": "/section/pages/page~template/-/intro",
     "type": "text",
     "decorations": [
       {
         "type": "condition",
         "data": {
-          "if": "$/section/pages/page~template === /object/templates/home.blade.php"
+          "if": "$/section/pages/page~template/- === /object/templates/home.blade.php"
         }
       }
     ]
   },
   {
-    "parent_key": "/section/pages/page~template",
+    "parent_key": "/section/pages/page~template/-",
     "key": "/section/pages/page~template/-/phone",
     "type": "text",
     "decorations": [
       {
         "type": "condition",
         "data": {
-          "if": "$/section/pages/page~template === /object/templates/contact.blade.php"
+          "if": "$/section/pages/page~template/- === /object/templates/contact.blade.php"
         }
       }
     ]
@@ -271,7 +271,7 @@ To get all the options (tho show the options in select dropdown), you need to ca
   "data": [
     {
       "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template",
-      "component_key": "/section/pages/page~template",
+      "component_key": "/section/pages/page~template/-",
       "value": "/object/templates/contact.blade.php"
     },
     {
