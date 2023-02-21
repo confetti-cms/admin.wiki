@@ -31,12 +31,13 @@
     $pages = section('pages');
 
     $pages->button('new')->toKey('/pages/page~');
-    // Generate a list with 3 columns for the pages overview & get current page
-    $page = $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit()->where('slug' , request()->slug())->first();
+    // Generate a list with 3 columns for the pages overview & get the current page
+    $page = $pages->list('page')->columns(['active', 'title', 'slug'])
+                  ->where('slug' , request()->slug())->first();
 
     // Define de fields for every page
     $title = $page->text('title')->min(2)->max(300)->required();
-    $page->text('slug')->urlFriendly()->unique()->default($title);
+    $page->text('slug')->regex('^[\w\-_]*$')->help('Characters, `_` or `-`')->unique()->default($title);
     $page->checkbox('active');
     $page->select('template')->fromDirectory('/views/templates');
 @endphp
