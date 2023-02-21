@@ -30,7 +30,7 @@
 @php
     $pages = section('pages');
 
-    $pages->button()->new();
+    $pages->button('new')->toKey('/pages/page~');
     // Generate a list with 3 columns for the pages overview & get current page
     $page = $pages->list('page')->columns('active', 'title', 'slug')->delete()->edit()->where('slug' , request()->slug())->first();
 
