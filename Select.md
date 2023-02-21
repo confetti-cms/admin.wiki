@@ -125,38 +125,38 @@ $feature->select('logo')->byDirectory('/image')
 
 ```json
 [
+{
+    "parent_key": "/section/feature",
+    "key": "/section/feature/logo/-",
+    "type": "select",
+    "decorations": [
     {
-        "parent_key": "/section/feature",
-        "key": "/section/feature/logo/-",
-        "type": "select",
-        "decorations": [
-        {
-            "type": "byDirectory",
-            "data": {
-                "target": "/object/image"
-            }
+        "type": "byDirectory",
+        "data": {
+            "target": "/object/image"
         }
-        ]
+    }
+    ]
+},
+{
+    "parent_key": "/section/feature/logo/-",
+    "key": "/section/feature/logo/-/logo.png",
+    "type": "select",
+    "decorations": [
+    {
+        "type": "label",
+        "data": {
+            "value": "Company logo"
+        }
     },
     {
-        "parent_key": "/section/feature/logo/-",
-        "key": "/section/feature/logo/-/logo.png",
-        "type": "select",
-        "decorations": [
-        {
-            "type": "label",
-            "data": {
-                "value": "Company logo"
-            }
-        },
-        {
-            "type": "original_key",
-            "data": {
-                "key": "/object/image/company_logo.png"
-            }
+        "type": "original_key",
+        "data": {
+            "key": "/object/image/company_logo.png"
         }
-        ]
     }
+    ]
+}
 ]
 ```
 
@@ -187,45 +187,45 @@ $template = $page->select('template')->byDirectory('/templates')
 
 ```json
 [
-                {
-        "parent_key": "/section/pages/page~",
-        "key": "/section/pages/page~template/-",
-        "type": "select",
-        "decorations": [
-            {
-                "type": "byDirectory",
-                "data": {
-                    "target": "/object/templates"
-                }
-            }
-        ]
-    },
+{
+    "parent_key": "/section/pages/page~",
+    "key": "/section/pages/page~template/-",
+    "type": "select",
+    "decorations": [
     {
-        "parent_key": "/section/pages/page~template/-",
-        "key": "/section/pages/page~template/-/intro",
-        "type": "text",
-        "decorations": [
-            {
-                "type": "condition",
-                "data": {
-                    "if": "$/section/pages/page~template/- === /object/templates/home.blade.php/-"
-                }
-            }
-        ]
-    },
-    {
-        "parent_key": "/section/pages/page~template/-",
-        "key": "/section/pages/page~template/-/phone",
-        "type": "text",
-        "decorations": [
-            {
-                "type": "condition",
-                "data": {
-                    "if": "$/section/pages/page~template/- === /object/templates/contact.blade.php/-"
-                }
-            }
-        ]
+        "type": "byDirectory",
+        "data": {
+            "target": "/object/templates"
+        }
     }
+    ]
+},
+{
+    "parent_key": "/section/pages/page~template/-",
+    "key": "/section/pages/page~template/-/intro",
+    "type": "text",
+    "decorations": [
+    {
+        "type": "condition",
+        "data": {
+            "if": "$/section/pages/page~template/- === /object/templates/home.blade.php/-"
+        }
+    }
+    ]
+},
+{
+    "parent_key": "/section/pages/page~template/-",
+    "key": "/section/pages/page~template/-/phone",
+    "type": "text",
+    "decorations": [
+    {
+        "type": "condition",
+        "data": {
+            "if": "$/section/pages/page~template/- === /object/templates/contact.blade.php/-"
+        }
+    }
+    ]
+}
 ]
 ```
 
@@ -233,32 +233,32 @@ To get all the options (tho show the options in select dropdown), you need to ca
 
 ```json
 [
+{
+    "parent_key": "/object/templates",
+    "key": "/object/templates/home.blade.php/-",
+    "type": "object",
+    "decorations": [
     {
-        "parent_key": "/object/templates",
-        "key": "/object/templates/home.blade.php/-",
-        "type": "object",
-        "decorations": [
-            {
-                "type": "label",
-                "data": {
-                    "value": "Homepage"
-                }
-            }
-        ]
-    },
-    {
-        "parent_key": "/object/templates",
-        "key": "/object/templates/contact.blade.php/-",
-        "type": "object",
-        "decorations": [
-            {
-                "type": "label",
-                "data": {
-                    "value": "Contact"
-                }
-            }
-        ]
+        "type": "label",
+        "data": {
+            "value": "Homepage"
+        }
     }
+    ]
+},
+{
+    "parent_key": "/object/templates",
+    "key": "/object/templates/contact.blade.php/-",
+    "type": "object",
+    "decorations": [
+    {
+        "type": "label",
+        "data": {
+            "value": "Contact"
+        }
+    }
+    ]
+}
 ]
 ```
 
