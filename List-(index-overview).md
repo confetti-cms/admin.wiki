@@ -4,9 +4,9 @@
 {{-- index.blade.php --}}
 @php
     $pages = section('pages');
-    $pages->button('add_page')->new('page~');
+    $pages->button('new_page')->toKey('page~');
     // Generate a list with 3 columns for the pages overview & get the current page
-    $page = $pages->list('page')->columns(['active', 'title', 'slug'])->buttonDelete()->buttonEdit()
+    $page = $pages->list('page')->columns(['active', 'title', 'slug'])
                   ->where('slug' , request()->slug())->first();
     // Define de fields for every page
     $title = $page->text('title')->min(2)->max(300)->required();
