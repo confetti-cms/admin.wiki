@@ -13,65 +13,65 @@ $feature->select('shape')->options(['cycle','square'])
 
 ```json
 [
-  {
+{
     "parent_key": "/section/intro",
     "key": "/section/intro/shape",
     "type": "select",
     "decorations": [
-      {
+    {
         "type": "label",
         "data": {
-          "value": "Shape"
+            "value": "Shape"
         }
-      },
-      {
+    },
+    {
         "type": "default",
         "data": {
-          "value": "cycle"
+            "value": "cycle"
         }
-      },
-      {
+    },
+    {
         "type": "help",
         "data": {
-          "value": "Type here the title intro title"
+            "value": "Type here the title intro title"
         }
-      },
-      {
+    },
+    {
         "type": "prefix_object",
         "data": {
-          "image_url": "/object/assets/icon_shape.png"
+            "image_url": "/object/assets/icon_shape.png"
         }
-      },
-      {
+    },
+    {
         "type": "suffix",
         "data": {
-          "image_url": "/object/assets/icon_shape_suffix.png"
+            "image_url": "/object/assets/icon_shape_suffix.png"
         }
-      },
-      {
+    },
+    {
         "type": "options",
         "data": {
-          "options": [
+            "options": [
             {
-              "key": "cycle",
-              "label": "Cycle"
+                "key": "cycle",
+                "label": "Cycle"
             },
             {
-              "key": "square",
-              "label": "Square"
+                "key": "square",
+                "label": "Square"
             }
-          ]
+            ]
         }
-      }
+    }
     ],
     "source": {
-      "directory": "views",
-      "file": "home.blade.php",
-      "line": 43,
-      "from": 27,
-      "to": 34
+        "directory": "views",
+        "file": "home.blade.php",
+        "line": 43,
+        "from": 27,
+        "to": 34
     }
-  }
+}
 ]
 ```
 
@@ -85,35 +85,35 @@ $feature->select('shape')->options(['shape1' => 'Cycle', 'shape2' => 'Square'])
 
 ```json
 [
-  {
+{
     "parent_key": "/section/intro",
     "key": "/section/intro/shape",
     "type": "select",
     "decorations": [
-      {
+    {
         "type": "options",
         "data": {
-          "options": [
+            "options": [
             {
-              "key": "shape1",
-              "label": "Cycle"
+                "key": "shape1",
+                "label": "Cycle"
             },
             {
-              "key": "shape2",
-              "label": "Square"
+                "key": "shape2",
+                "label": "Square"
             }
-          ]
+            ]
         }
-      }
+    }
     ]
-  }
+}
 ]
 
 ```
 
 ## Using key pointers /-
 
-Key pointer `/-` means; the key after this will refer to another component. This can be an object/file. In this case, they are files from directory `/logos`. You can find the original key in the decoration of the object component.
+Key pointer `/-` means; the key after this will refer to another component. This can be an object/file. In this case, they are files from directory `/logos`. That object can refer to other components of the file with another `/-`. You can find the original key in the decoration of the object component.
 
 ## Example by directory
 
@@ -125,38 +125,38 @@ $feature->select('logo')->byDirectory('/image')
 
 ```json
 [
-  {
-    "parent_key": "/section/feature",
-    "key": "/section/feature/logo/-",
-    "type": "select",
-    "decorations": [
-      {
-        "type": "byDirectory",
-        "data": {
-          "target": "/object/image"
+    {
+        "parent_key": "/section/feature",
+        "key": "/section/feature/logo/-",
+        "type": "select",
+        "decorations": [
+        {
+            "type": "byDirectory",
+            "data": {
+                "target": "/object/image"
+            }
         }
-      }
-    ]
-  },
-  {
-    "parent_key": "/section/feature/logo/-",
-    "key": "/section/feature/logo/-/logo.png",
-    "type": "select",
-    "decorations": [
-      {
-        "type": "label",
-        "data": {
-          "target": "company_logo.png"
+        ]
+    },
+    {
+        "parent_key": "/section/feature/logo/-",
+        "key": "/section/feature/logo/-/logo.png",
+        "type": "select",
+        "decorations": [
+        {
+            "type": "label",
+            "data": {
+                "value": "Company logo"
+            }
+        },
+        {
+            "type": "original_key",
+            "data": {
+                "key": "/object/image/company_logo.png"
+            }
         }
-      },
-      {
-        "type": "original_key",
-        "data": {
-          "key": "/object/image/company_logo.png"
-        }
-      }
-    ]
-  }
+        ]
+    }
 ]
 ```
 
@@ -187,45 +187,45 @@ $template = $page->select('template')->byDirectory('/templates')
 
 ```json
 [
-  {
-    "parent_key": "/section/pages/page~",
-    "key": "/section/pages/page~template/-",
-    "type": "select",
-    "decorations": [
-      {
-        "type": "byDirectory",
-        "data": {
-          "target": "/object/templates"
-        }
-      }
-    ]
-  },
-  {
-    "parent_key": "/section/pages/page~template/-",
-    "key": "/section/pages/page~template/-/intro",
-    "type": "text",
-    "decorations": [
-      {
-        "type": "condition",
-        "data": {
-          "if": "$/section/pages/page~template/- === /object/templates/home.blade.php"
-        }
-      }
-    ]
-  },
-  {
-    "parent_key": "/section/pages/page~template/-",
-    "key": "/section/pages/page~template/-/phone",
-    "type": "text",
-    "decorations": [
-      {
-        "type": "condition",
-        "data": {
-          "if": "$/section/pages/page~template/- === /object/templates/contact.blade.php"
-        }
-      }
-    ]
-  }
+                {
+        "parent_key": "/section/pages/page~",
+        "key": "/section/pages/page~template/-",
+        "type": "select",
+        "decorations": [
+            {
+                "type": "byDirectory",
+                "data": {
+                    "target": "/object/templates"
+                }
+            }
+        ]
+    },
+    {
+        "parent_key": "/section/pages/page~template/-",
+        "key": "/section/pages/page~template/-/intro",
+        "type": "text",
+        "decorations": [
+            {
+                "type": "condition",
+                "data": {
+                    "if": "$/section/pages/page~template/- === /object/templates/home.blade.php/-"
+                }
+            }
+        ]
+    },
+    {
+        "parent_key": "/section/pages/page~template/-",
+        "key": "/section/pages/page~template/-/phone",
+        "type": "text",
+        "decorations": [
+            {
+                "type": "condition",
+                "data": {
+                    "if": "$/section/pages/page~template/- === /object/templates/contact.blade.php/-"
+                }
+            }
+        ]
+    }
 ]
 ```
 
@@ -233,32 +233,32 @@ To get all the options (tho show the options in select dropdown), you need to ca
 
 ```json
 [
-  {
-    "parent_key": "/object/templates",
-    "key": "/object/templates/home.blade.php",
-    "type": "object",
-    "decorations": [
-      {
-        "type": "label",
-        "data": {
-          "value": "Homepage"
-        }
-      }
-    ]
-  },
-  {
-    "parent_key": "/object/templates",
-    "key": "/object/templates/contact.blade.php",
-    "type": "object",
-    "decorations": [
-      {
-        "type": "label",
-        "data": {
-          "value": "Contact"
-        }
-      }
-    ]
-  }
+    {
+        "parent_key": "/object/templates",
+        "key": "/object/templates/home.blade.php/-",
+        "type": "object",
+        "decorations": [
+            {
+                "type": "label",
+                "data": {
+                    "value": "Homepage"
+                }
+            }
+        ]
+    },
+    {
+        "parent_key": "/object/templates",
+        "key": "/object/templates/contact.blade.php/-",
+        "type": "object",
+        "decorations": [
+            {
+                "type": "label",
+                "data": {
+                    "value": "Contact"
+                }
+            }
+        ]
+    }
 ]
 ```
 
@@ -268,18 +268,18 @@ To get all the options (tho show the options in select dropdown), you need to ca
 
 ```json
 {
-  "data": [
+    "data": [
     {
-      "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template",
-      "component_key": "/section/pages/page~template/-",
-      "value": "/object/templates/contact.blade.php"
+        "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/-",
+        "component_key": "/section/pages/page~template/-",
+        "value": "/object/templates/contact.blade.php"
     },
     {
-      "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/phone",
-      "component_key": "/section/pages/page~template/-/phone",
-      "value": "06-47465837"
+        "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/-/phone",
+        "component_key": "/section/pages/page~template/-/phone",
+        "value": "06-47465837"
     }
-  ]
+    ]
 }
 ```
 
@@ -301,10 +301,10 @@ $employer->select('favorite_movie')->byContent('/section/movies')->where('stars'
 ```json
 
 {
-  "type": "rest_v1",
-  "data": {
-    "endpoint": "https://api.movie-lovers.com/sections/structure/components?key_prefix=section.movies&where=stars>2"
-  }
+    "type": "rest_v1",
+    "data": {
+        "endpoint": "https://api.movie-lovers.com/sections/structure/components?key_prefix=section.movies&where=stars>2"
+    }
 }
 
 ```
