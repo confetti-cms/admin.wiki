@@ -4,7 +4,7 @@
 {{-- index.blade.php --}}
 @php
     $pages = section('pages');
-    $pages->button('add_page')->new('page');
+    $pages->button('add_page')->new('page~');
     // Generate a list with 3 columns for the pages overview & get the current page
     $page = $pages->list('page')->columns(['active', 'title', 'slug'])->buttonDelete()->buttonEdit()
                   ->where('slug' , request()->slug())->first();
