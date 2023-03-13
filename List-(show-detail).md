@@ -155,32 +155,30 @@ Component keys are there to receive the input fields and the content keys to sto
 ## Get Content:
 ```json
 {
-    "data": [
-        {
-            "key": "/section/footer/title",
-            "component_key": "/section/footer/title",
-            "value": "Follow us on social media"
-        },
-        {
-            "key": "/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/url",
-            "component_key": "/section/footer/socials~/url",
-            "value": "https://facebook.com/bart-is-cool"
-        },
-        {
-            "key": "/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/icon",
-            "component_key": "/section/footer/socials~/-/icon",
-            "value": "/object/icons/facebook.svg"
-        },
-        {
-            "key": "/section/footer/socials~665627a8-10bd-4fce-be1c-13dc2dc671fd/url",
-            "component_key": "/section/footer/socials~/url",
-            "value": "https://instagram.com/bart-is-cool"
-        },
-        {
-            "key": "/section/footer/socials~665627a8-10bd-4fce-be1c-13dc2dc671fd/icon",
-            "component_key": "/section/footer/socials~/icon",
-            "value": "/object/icons/instagram.svg"
-        }
-    ]
+  "data": [
+    {
+      "content_key": "/section/footer",
+      "component_key": "/section/footer",
+      "data": {
+        "title": "Follow us on social media"
+      }
+    },
+    {
+      "content_key": "/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b",
+      "component_key": "/section/footer/socials~",
+      "data": {
+        "url": "https://www.facebook.com/cool-bart",
+        "icon": "/object/icons/facebook.svg"
+      }
+    },
+    {
+      "content_key": "/section/footer/socials~e31dccee-asdf-fwes-avds-hufdsahflewhf",
+      "component_key": "/section/footer/socials~",
+      "data": {
+        "url": "https://www.twitter.com/cool-bart",
+        "icon": "/object/icons/twitter.svg"
+      }
+    }
+  ]
 }
 ```
