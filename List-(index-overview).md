@@ -168,15 +168,26 @@ By type menu_left you can know which menu item you have selected. Other than tha
 ### Get content
 
 ```json
-[
-  {
-    "content_key": "/section/pages/page~665627a8-10bd-4fce-be1c-13dc2dc671fd",
-    "component_key": "/section/pages/page~",
-    "data": {
-      "title": "Home page",
-      "slug": "a-long-title-that-serves-as-slug",
-      "status": "published",
+{
+  "data": [
+    {
+      "content_key": "/section/pages/page~665627a8-10bd-4fce-be1c-13dc2dc671fd",
+      "component_key": "/section/pages/page~",
+      "data": {
+        "title": "Home page",
+        "slug": "a-long-title-that-serves-as-slug",
+        "status": "published"
+      }
     },
-  }
-]
+    {
+      "content_key": "/section/pages/page~665627a8-asds-fdsa-fewe-asdfdsfjhwef",
+      "component_key": "/section/pages/page~",
+      "data": {
+        "title": "Contact page",
+        "slug": "contact",
+        "status": "published"
+      }
+    }
+  ]
+}
 ```
