@@ -152,7 +152,7 @@ Component keys are there to receive the input fields and the content keys to sto
 ]
 ```
 
-## Get Content:
+## Get Content
 ```json
 {
   "data": [
