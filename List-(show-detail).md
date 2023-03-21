@@ -38,8 +38,8 @@ Component keys are there to receive the input fields and the content keys to sto
 ```json
 [
 {
-    "parent_key": "",
-    "key": "/section/footer",
+    "id": "/section/footer",
+    "parent_id": "",
     "type": "section",
     "decorations": [
     {
@@ -58,8 +58,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "parent_key": "footer",
-    "key": "/section/footer/title",
+    "id": "/section/footer/title",
+    "parent_id": "footer",
     "type": "text",
     "decorations": [
     {
@@ -78,8 +78,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "parent_key": "footer",
-    "key": "/section/footer/socials~",
+    "id": "/section/footer/socials~",
+    "parent_id": "footer",
     "type": "list",
     "decorations": [
     {
@@ -110,8 +110,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "parent_key": "footer/socials~",
-    "key": "/section/footer/socials~/url",
+    "id": "/section/footer/socials~/url",
+    "parent_id": "footer/socials~",
     "type": "url",
     "decorations": [
     {
@@ -130,8 +130,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "parent_key": "footer/socials~",
-    "key": "/section/footer/socials~/icon",
+    "id": "/section/footer/socials~/icon",
+    "parent_id": "footer/socials~",
     "type": "byDirectory",
     "decorations": [
     {
@@ -157,23 +157,23 @@ Component keys are there to receive the input fields and the content keys to sto
 {
   "data": [
     {
-      "content_key": "/section/footer",
-      "component_key": "/section/footer",
+      "id": "/section/footer",
+      "component_id": "/section/footer",
       "data": {
         "title": "Follow us on social media"
       }
     },
     {
-      "content_key": "/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b",
-      "component_key": "/section/footer/socials~",
+      "id": "/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b",
+      "component_id": "/section/footer/socials~",
       "data": {
         "url": "https://www.facebook.com/cool-bart",
         "icon": "/object/icons/facebook.svg"
       }
     },
     {
-      "content_key": "/section/footer/socials~e31dccee-asdf-fwes-avds-hufdsahflewhf",
-      "component_key": "/section/footer/socials~",
+      "id": "/section/footer/socials~e31dccee-asdf-fwes-avds-hufdsahflewhf",
+      "component_id": "/section/footer/socials~",
       "data": {
         "url": "https://www.twitter.com/cool-bart",
         "icon": "/object/icons/twitter.svg"
