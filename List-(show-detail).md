@@ -12,9 +12,9 @@ You have 2 different keys:
 **Content key** example:
 `/section/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/url`
 
-Component keys are there to receive the input fields and the content keys to store specific values. We use the `~` when an UUID is necessary to store a value.
+Component keys are there to receive the input fields and the content keys to store specific values. We use the `~` when a UUID is necessary to store a value.
 
-> I have to use something like a `~` because otherwise it is difficult to replace `/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/url` with `/section/footer_menu/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/url` if a component key has been modified in the blade files.
+> I have to use something like a `~` because otherwise it is difficult to replace `/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/url` with `/section/footer_menu/socials~e31dccee-5f38-4a94-bec0-d5e35568214b/url` if a component key (footer) has been modified in the blade files.
 
 ## Example
 
@@ -38,8 +38,8 @@ Component keys are there to receive the input fields and the content keys to sto
 ```json
 [
 {
-    "id": "/section/footer",
-    "parent_id": "",
+    "key": "/section/footer",
+    "parent_key": "",
     "type": "section",
     "decorations": [
     {
@@ -58,8 +58,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "id": "/section/footer/title",
-    "parent_id": "footer",
+    "key": "/section/footer/title",
+    "parent_key": "footer",
     "type": "text",
     "decorations": [
     {
@@ -78,8 +78,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "id": "/section/footer/socials~",
-    "parent_id": "footer",
+    "key": "/section/footer/socials~",
+    "parent_key": "footer",
     "type": "list",
     "decorations": [
     {
@@ -110,8 +110,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "id": "/section/footer/socials~/url",
-    "parent_id": "footer/socials~",
+    "key": "/section/footer/socials~/url",
+    "parent_key": "footer/socials~",
     "type": "url",
     "decorations": [
     {
@@ -130,8 +130,8 @@ Component keys are there to receive the input fields and the content keys to sto
     }
 },
 {
-    "id": "/section/footer/socials~/icon",
-    "parent_id": "footer/socials~",
+    "key": "/section/footer/socials~/icon",
+    "parent_key": "footer/socials~",
     "type": "byDirectory",
     "decorations": [
     {
@@ -158,14 +158,14 @@ Component keys are there to receive the input fields and the content keys to sto
   "data": [
     {
       "id": "/section/footer",
-      "component_id": "/section/footer",
+      "component_key": "/section/footer",
       "data": {
         "title": "Follow us on social media"
       }
     },
     {
       "id": "/section/footer/socials~e31dccee-5f38-4a94-bec0-d5e35568214b",
-      "component_id": "/section/footer/socials~",
+      "component_key": "/section/footer/socials~",
       "data": {
         "url": "https://www.facebook.com/cool-bart",
         "icon": "/object/icons/facebook.svg"
@@ -173,7 +173,7 @@ Component keys are there to receive the input fields and the content keys to sto
     },
     {
       "id": "/section/footer/socials~e31dccee-asdf-fwes-avds-hufdsahflewhf",
-      "component_id": "/section/footer/socials~",
+      "component_key": "/section/footer/socials~",
       "data": {
         "url": "https://www.twitter.com/cool-bart",
         "icon": "/object/icons/twitter.svg"
