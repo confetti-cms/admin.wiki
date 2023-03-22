@@ -125,38 +125,38 @@ $feature->select('logo')->byDirectory('/image')
 
 ```json
 [
-{
-    "parent_key": "/section/feature",
-    "key": "/section/feature/logo/-",
-    "type": "select",
-    "decorations": [
     {
-        "type": "byDirectory",
-        "data": {
-            "target": "/object/image"
+        "parent_key": "/section/feature",
+        "key": "/section/feature/logo/-",
+        "type": "select",
+        "decorations": [
+        {
+            "type": "byDirectory",
+            "data": {
+                "target": "/object/image"
+            }
         }
-    }
-    ]
-},
-{
-    "parent_key": "/section/feature/logo/-",
-    "key": "/section/feature/logo/-/logo.png",
-    "type": "select",
-    "decorations": [
-    {
-        "type": "label",
-        "data": {
-            "value": "Company logo"
-        }
+        ]
     },
     {
-        "type": "original_key",
-        "data": {
-            "key": "/object/image/company_logo.png"
+        "parent_key": "/section/feature/logo/-",
+        "key": "/section/feature/logo/-/logo.png",
+        "type": "select",
+        "decorations": [
+        {
+            "type": "label",
+            "data": {
+                "value": "Company logo"
+            }
+        },
+        {
+            "type": "original_key",
+            "data": {
+                "key": "/object/image/company_logo.png"
+            }
         }
+        ]
     }
-    ]
-}
 ]
 ```
 
@@ -264,18 +264,18 @@ To get all the options (tho show the options in select dropdown), you need to ca
 
 ### Content
 
-> GET /content?key_prefix=/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b
+> GET /content?id_prefix=/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b
 
 ```json
 {
     "data": [
     {
-        "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/-",
+        "id": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/-",
         "component_key": "/section/pages/page~template/-",
         "value": "/object/templates/contact.blade.php"
     },
     {
-        "key": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/-/phone",
+        "id": "/section/pages/page~e31dccee-5f38-4a94-bec0-d5e35568214b/template/-/phone",
         "component_key": "/section/pages/page~template/-/phone",
         "value": "06-47465837"
     }
@@ -283,7 +283,7 @@ To get all the options (tho show the options in select dropdown), you need to ca
 }
 ```
 
-## Example by other section
+## Example by other content
 
 💩 **Not for mvp**
 
@@ -301,10 +301,17 @@ $employer->select('favorite_movie')->byContent('/section/movies')->where('stars'
 ```json
 
 {
-    "type": "rest_v1",
-    "data": {
-        "endpoint": "https://api.movie-lovers.com/sections/structure/components?key_prefix=section.movies&where=stars>2"
+    "parent_key": "/object",
+    "key": "/object/favorite_movie",
+    "type": "select",
+    "decorations": [
+    {
+        "type": "by_content",
+        "data": {
+            "value": "/sections/structure/components?id=/section/movies&where=stars>2"
+        }
     }
+    ]
 }
 
 ```
