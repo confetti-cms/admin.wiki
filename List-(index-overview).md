@@ -167,7 +167,7 @@ By type menu_left you can know which menu item you have selected. Other than tha
 
 ### Get content
 
-> GET /content?component_id=/section/pages/page~
+> GET /content?component_key=/section/pages/page~
 
 ```json
 {
