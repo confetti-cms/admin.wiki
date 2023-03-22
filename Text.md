@@ -6,8 +6,10 @@ https://formkit.com/inputs/text
 ## Example
 
 ```php
-$intro->text('title')->min(10)->max(100)->prefixImage('/icons/h1.svg')
+$intro->text('title')->min(10)->max(100)->prefix(':/object/icons/h1.svg:')
 ```
+
+> The opening : end closing : are used to identify the value as a path to an object. For now, the object can be an icon or an image. To not use the double ::, you can prefix it with raw text. It is up to the frontend to parse the prefix.
 
 ## Confetti Schema
 
@@ -62,7 +64,9 @@ $intro->text('title')->min(10)->max(100)->prefixImage('/icons/h1.svg')
       },
       {
         "type": "prefix",
-        "image_url": "/object/icons/h1.svg"
+        "data": {
+          "value": ":/object/icons/h1.svg:"
+        }
       }
     ],
     "source": {
@@ -85,43 +89,46 @@ $intro->text('title')->min(10)->max(100)->prefixImage('/icons/h1.svg')
 {
   "data": [
     {
-      "key": "/section/intro/title",
+      "id": "/section/intro/title",
       "value": "Intro Title"
-    }
+    }    
   ]
 }
 ```
 
 ## Fetch all content of intro
 
-> GET /contents?key_path=/section/intro
+> GET /contents?id_path=/section/intro
 > to get all values from intro and deeper
 
 ```json
 {
   "data": [
     {
-      "key": "/section/intro/title",
+      "id": "/section/intro/title",
+      "component_id": "/section/intro/title",
       "value": "Intro Title"
     },
     {
-      "key": "/section/intro/group1/other_key",
+      "id": "/section/intro/group1/other_key",
+      "component_id": "/section/intro/group1/other_key",
       "value": "Other value"
     }
   ]
 }
 ```
 
-## Get exact content of key
+## Get exact content by id
 
-> GET /contents?key=/section/intro/title
+> GET /contents?id=/section/intro/title
 > to get all values from intro without nested values like multiple or groups
 
 ```json
 {
   "data": [
     {
-      "key": "/section/intro/title",
+      "id": "/section/intro/title",
+      "component_id": "/section/intro/title",
       "value": "Intro Title"
     }
   ]
