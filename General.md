@@ -1,12 +1,12 @@
 The most admin pages will consist of 1 section. You will receive an array with components per section. The first component will consist of type `section`. This array is completed by other components.
 
-All possible ids in an object will always be present. In an array, you do not get back the objects that are not defined (in the blade file). For example, the object with type `help` will not be present if it is not defined.
+All possible keys in an object will always be present. In an array, you do not get back the objects that are not defined (in the blade files). For example, the object with type `help` will not be present if it is not defined.
 
 ```json
 [
   {
-    "id": "/object/views/home.blade.php",
-    "parent_id": "object",
+    "parent_key": "object",
+    "key": "/object/views/home.blade.php",
     "type": "object",
     "decorations": [
       {
@@ -25,8 +25,8 @@ All possible ids in an object will always be present. In an array, you do not ge
     }
   },
   {
-    "id": "/section/pages",
-    "parent_id": "section",
+    "parent_key": "section",
+    "key": "/section/pages",
     "type": "section",
     "decorations": [
       {
@@ -45,8 +45,8 @@ All possible ids in an object will always be present. In an array, you do not ge
     }
   },
   {
-    "id": "/section/pages/intro",
-    "parent_id": "pages",
+    "parent_key": "pages",
+    "key": "/section/pages/intro",
     "type": "group",
     "decorations": [
       {
@@ -65,8 +65,8 @@ All possible ids in an object will always be present. In an array, you do not ge
     }
   },
   {
-    "id": "/section/pages/intro/shape",
-    "parent_id": "pages.intro",
+    "parent_key": "pages.intro",
+    "key": "/section/pages/intro/shape",
     "type": "select",
     "decorations": [
       {
@@ -78,11 +78,11 @@ All possible ids in an object will always be present. In an array, you do not ge
         "data": {
           "options": [
             {
-              "id": "shape1",
+              "key": "shape1",
               "value": "Cycle"
             },
             {
-              "id": "shape2",
+              "key": "shape2",
               "value": "Square"
             }
           }
