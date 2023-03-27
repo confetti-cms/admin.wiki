@@ -8,7 +8,7 @@ https://formkit.com/inputs/text
 ## Example
 
 ```php
-$intro->text('title')->min(10)->max(100)->prefix(':/object/icons/h1.svg:')
+$intro->text('title')->min(10)->max(100)->prefix('EURO')
 ```
 
 > The opening : end closing : are used to identify the value as a path to an object. For now, the object can be an icon or an image. To not use the double ::, you can prefix it with raw text. It is up to the frontend to parse the prefix.
@@ -76,7 +76,7 @@ $intro->text('title')->min(10)->max(100)->prefix(':/object/icons/h1.svg:')
       {
         "type": "prefix",
         "data": {
-          "value": ":/object/icons/h1.svg:"
+          "value": "EURO"
         }
       }
     ],
