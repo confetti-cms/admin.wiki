@@ -13,6 +13,13 @@ $intro->text('title')->min(10)->max(100)->prefix(':/object/icons/h1.svg:')
 
 ## Confetti Schema
 
+**Get one component**
+`GET /structure/components?key=/section/intro/title`
+**Get the components with a specific parent key**
+`GET /structure/components?parent_key=/section/intro`
+**Get the components with prefixed with this key**
+`GET /structure/components?key_path=/section/intro`
+
 ```json
 [
   {
