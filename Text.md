@@ -1,6 +1,8 @@
 ## FormKit
 
 ![image](https://user-images.githubusercontent.com/16726304/202292003-c6079e90-4078-4aef-b358-db415c9d0303.png)
+
+
 https://formkit.com/inputs/text
 
 ## Example
@@ -15,8 +17,10 @@ $intro->text('title')->min(10)->max(100)->prefix(':/object/icons/h1.svg:')
 
 **Get one component**
 `GET /structure/components?key=/section/intro/title`
+
 **Get the components with a specific parent key**
 `GET /structure/components?parent_key=/section/intro`
+
 **Get the components with prefixed with this key**
 `GET /structure/components?key_path=/section/intro`
 
