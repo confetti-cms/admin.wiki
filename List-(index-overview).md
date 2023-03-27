@@ -29,7 +29,7 @@
 
 ## Confetti Schema
 
-> GET /structure/components?key_path=/section/pages
+> GET /structure/components?parent_key=/section/pages
 
 By type menu_left you can know which menu item you have selected. Other than that you don't need it here.
 `self` is a normal link
@@ -37,35 +37,6 @@ By type menu_left you can know which menu item you have selected. Other than tha
 
 ```json
 [
-  {
-    "parent_key": "/section",
-    "key": "/section/pages",
-    "type": "section",
-    "decorations": [
-      {
-        "type": "menu_left",
-        "component_key": "/section/pages",
-        "data": {
-          "method": "direct",
-          "label": "Pages",
-          "url": "/section/pages"
-        }
-      },
-      {
-        "type": "label",
-        "data": {
-          "value": "Pages"
-        }
-      }
-    ],
-    "source": {
-      "directory": "",
-      "file": "index.blade.php",
-      "line": 2,
-      "from": 0,
-      "to": 0
-    }
-  },
   {
     "parent_key": "/section/pages",
     "key": "/section/pages/add_page",
@@ -138,27 +109,6 @@ By type menu_left you can know which menu item you have selected. Other than tha
       "line": 2,
       "from": 0,
       "to": 0
-    }
-  },
-  {
-    "parent_key": "/section/pages/page~",
-    "key": "/section/pages/page~/description",
-    "component_key": "/section/pages/page~/description",
-    "type": "text",
-    "decorations": [
-      {
-        "type": "label",
-        "data": {
-          "value": "Description"
-        }
-      }
-    ],
-    "source": {
-      "directory": "/views/templates",
-      "file": "home.blade.php",
-      "line": 1,
-      "from": 1,
-      "to": 34
     }
   }
 ]
