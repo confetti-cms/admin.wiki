@@ -29,7 +29,7 @@
 
 ## Confetti Schema
 
-> GET /components?id_path=/section/pages
+> GET /structure/components?id_path=/section/pages
 
 By type menu_left you can know which menu item you have selected. Other than that you don't need it here.
 `self` is a normal link
