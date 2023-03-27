@@ -16,7 +16,7 @@ $intro->text('title')->min(10)->max(100)->prefix(':/object/icons/h1.svg:')
 ```json
 [
   {
-    "parent_key": "intro",
+    "parent_key": "/section/intro",
     "key": "/section/intro/title",
     "type": "text",
     "decorations": [
