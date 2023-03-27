@@ -73,35 +73,35 @@ By type menu_left you can know which menu item you have selected. Other than tha
       {
       "type": "columns",
       "component_key": "/section/pages/page~",
-        "data": {
-          "columns": [
-            {
-              "label": "Active",
-              "key": "/section/pages/page~/active"
-            },
-            {
-              "label": "Title",
-              "key": "/section/pages/page~/title"
-            },
-            {
-              "label": "Slug",
-              "key": "/section/pages/page~/slug"
-            }
-          ],
-          "actions": [
-            {
-              "type": "delete",
-              "target": "remove",
-              "url": "/section/pages/page~"
-            },
-            {
-              "type": "edit",
-              "target": "self",
-              "url": "/section/pages/page~"
-            }
-          ]
-        }
+      "data": {
+        "columns": [
+          {
+            "label": "Active",
+            "key": "/section/pages/page~/active"
+          },
+          {
+            "label": "Title",
+            "key": "/section/pages/page~/title"
+          },
+          {
+            "label": "Slug",
+            "key": "/section/pages/page~/slug"
+          }
+        ],
+        "actions": [
+          {
+            "type": "delete",
+            "target": "remove",
+            "component_key": "/section/pages/page~"
+          },
+          {
+            "type": "edit",
+            "target": "self",
+            "component_key": "/section/pages/page~"
+          }
+        ]
       }
+    }
     ],
     "source": {
       "directory": "",
