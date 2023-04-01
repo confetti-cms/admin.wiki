@@ -100,6 +100,17 @@ All possible keys in an object will always be present. In an array, you do not g
 ]
 ```
 
+### Get components endpoint parameters
+
+**Get one component**
+`GET /structure/components?key=/section/intro/title`
+
+**Get the components with a specific parent key**
+`GET /structure/components?parent_key=/section/intro`
+
+**Get the components with prefixed with this key**
+`GET /structure/components?key_path=/section/intro`
+
 ## Key prefix
 
 All components have a prefix. This is to differentiate between the different components.
